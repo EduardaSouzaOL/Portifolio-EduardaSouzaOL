@@ -625,6 +625,8 @@ section {
   letter-spacing: .05em;
   color: var(--ink-soft);
   padding-top: .2rem;
+  min-width: 80px;
+  flex-shrink: 0;
 }
 
 .timeline-content h4 {
