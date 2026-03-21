@@ -91,16 +91,7 @@ const observer = new IntersectionObserver((entries) => {
 
 reveals.forEach(el => observer.observe(el));
 
-/* ============================================================
-   FORMULÁRIO DE CONTATO
-   --
-   Por padrão, o envio é feito via Formspree.
-   Para ativar: crie uma conta em https://formspree.io,
-   crie um formulário e cole o ID no atributo `action` do
-   <form> no HTML (substitua SEU_ID).
-   
-   Alternativas gratuitas: EmailJS, Web3Forms.
-============================================================ */
+
 const form      = document.getElementById('contactForm');
 const feedback  = document.getElementById('formFeedback');
 const submitBtn = document.getElementById('submitBtn');
