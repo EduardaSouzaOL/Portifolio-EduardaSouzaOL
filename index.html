@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ✏️ Substitua pelo seu nome -->
+    <title>Maria Eduarda Souza de Oliveira · Portfólio</title>
+    <meta name="Name" content="Maria Eduarda Souza de Oliveira" />
+    <meta name="Description" content="Portfólio de estudante de Ciência da Computação" />
+
+    <!-- Fontes do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+        rel="stylesheet" />
+
+    <!-- Folha de estilos externa -->
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+
+    <!-- Cursor personalizado -->
+    <div class="cursor" id="cursor"></div>
+
+    <!-- NAVEGAÇÃO -->
+    <nav id="navbar">
+        <!-- ✏️ Suas iniciais ou apelido -->
+        <a href="#hero" class="nav-logo">Duda<span>Souza</span></a>
+        <ul class="nav-links" role="list">
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
+        <a href="#projetos" class="mobile-link">Projetos</a>
+        <a href="#sobre" class="mobile-link">Sobre</a>
+        <a href="#contato" class="mobile-link">Contato</a>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <!-- HERO -->
+    <section id="hero" aria-label="Apresentação">
+        <div class="hero-content">
+            <div class="hero-eyebrow">
+                <span class="dot"></span>
+                <!-- ✏️ Curso e período -->
+                <span class="label">Ciência da Computação · 3° Período</span>
+            </div>
+            
+            <h1>
+                <span class="name-block">Olá, sou</span>
+                <em>Maria Eduarda Souza de Oliveira</em>
+            </h1>
+            
+            <p class="hero-sub">
+                Estudante apaixonada por tecnologia, em construção constante —
+                explorando algoritmos, design e tudo que o mundo da computação tem a oferecer.
+            </p>
+            <div class="hero-ctas">
+                <a href="#projetos" class="btn btn-primary">
+                    Ver projetos
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" width="14"
+                        height="14">
+                        <path
+                            d="M6.22 3.22a.75.75 0 011.06 0l4.25 4.25a.75.75 0 010 1.06l-4.25 4.25a.75.75 0 01-1.06-1.06L9.94 8 6.22 4.28a.75.75 0 010-1.06z" />
+                    </svg>
+                </a>
+                <a href="#contato" class="btn btn-outline">Falar comigo</a>
+            </div>
+        </div>
+        <div class="scroll-hint" aria-hidden="true">
+            <span class="label">scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" aria-label="Projetos">
+        <div class="section-header reveal">
+            <h2>Projetos</h2>
+            <div class="section-line"></div>
+            <span class="label">Acadêmicos &amp; Pessoais</span>
+        </div>
+        <div class="projects-grid">
+
+            <!-- PROJETO DESTAQUE — ✏️ seu projeto principal -->
+            <article class="project-card featured reveal">
+                <span class="featured-badge">Destaque</span>
+                <div class="project-info">
+                    <span class="project-number">#001</span>
+                    <h3>Nome do Projeto Principal</h3>
+                    <p class="project-desc">
+                    <h2>&#127919; O Desafio</h2>
+                    <p>O portal enfrentava uma queda significativa no engajamento: os usuários passavam menos tempo
+                        consumindo notícias e acessavam o site com menor frequência.</p>
+                    <p>O diagnóstico revelou que <strong>jornadas excessivamente longas</strong> e uma <strong>interface
+                            pouco atrativa</strong> eram as principais barreiras entre o leitor e o conteúdo.</p>
+                    <h2>&#128187; A Solução</h2>
+                    <ul>
+                        <li><strong>Personalização Inteligente:</strong> Através de um sistema de recomendações baseado
+                            em tags e perfis customizáveis, entregamos o conteúdo que realmente importa para cada
+                            leitor.</li>
+                        <li><strong>Engajamento e Comunidade:</strong> Quebramos a barreira da leitura passiva ao
+                            introduzir comunidades de discussão e quizzes gamificados, incentivando a retenção e a troca
+                            de conhecimento.</li>
+                        <li><strong>Segurança e Dados:</strong> Tudo isso sob uma arquitetura de autenticação robusta e
+                            um dashboard administrativo que permite a visualização clara do crescimento e engajamento da
+                            plataforma.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <!-- ✏️ Suas tecnologias -->
+                        <span class="tech-tag">DJANGO</span>
+                        <span class="tech-tag">PYTHON</span>
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">Git</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/EduardaSouzaOL/Projetos2_JC_REC.O" target="_blank" rel="noopener"
+                            class="project-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55l-.01-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17a10.92 10.92 0 012.87-.39c.97 0 1.95.13 2.87.39 2.18-1.48 3.15-1.17 3.15-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.07.78 2.15l-.01 3.19c0 .31.21.66.79.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z" />
+                            </svg>
+                            GitHub
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/17x1MgEiD_d4uVYz0oPHWfYrt5y_ddRrg"
+                            class="project-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                            </svg>
+                            Site do projeto
+                        </a>
+                    </div>
+                </div>
+                <img src="assets/images/jornal-commercio.jpg" alt=" Screenshot do projeto" class="featured-image" />
+            </article>
+
+            <!-- PROJETO 2 -->
+            <article class="project-card reveal reveal-delay-1">
+                <span class="project-number">#002</span>
+                <h3>MesoShell</h3>
+                <p class="project-desc">
+                    Um sistema de interface de linha de comando robusto focado em gerenciamento de processos e fluxos de dados em baixo nível
+                </p>
+                <div class="tech-stack">
+                    <span class="tech-tag">C</span>
+                    <span class="tech-tag">Gestão de Processos</span>
+                    <span class="tech-tag">Manipulação de I/O</span>
+                    <span class="tech-tag">Comunicação</span>
+                    <span class="tech-tag">Linux</span>
+                    <span class="tech-tag">Git</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/EduardaSouzaOL/mini-shell.git" target="_blank" rel="noopener" class="project-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55l-.01-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17a10.92 10.92 0 012.87-.39c.97 0 1.95.13 2.87.39 2.18-1.48 3.15-1.17 3.15-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.07.78 2.15l-.01 3.19c0 .31.21.66.79.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z" />
+                        </svg>
+                        GitHub
+                    </a>
+                </div>
+            </article>
+
+            <!-- PROJETO 3 -->
+            <article class="project-card reveal reveal-delay-2">
+                <span class="project-number">#003</span>
+                <h3>Produto Tensorial - Implementação em C</h3>
+                <p class="project-desc">
+                    Programa em C capaz de processar e calcular o Produto Tensorial de múltiplas matrizes passadas por arquivos de texto.
+                    O projeto destaca a manipulação avançada de ponteiros e o gerenciamento eficiente de alocação dinâmica de memória frente ao crescimento exponencial de dados,
+                    com garantia de zero vazamentos (memory leaks) atestada pela ferramenta Valgrind
+                </p>
+                <div class="tech-stack">
+                    <span class="tech-tag">C</span>
+                    <span class="tech-tag">Estruturas de Dados</span>
+                    <span class="tech-tag">Gerenciamento de Memória</span>
+                    <span class="tech-tag">OpenMP</span>
+                    <span class="tech-tag">Serial</span>
+                    <span class="tech-tag">Threads</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/EduardaSouzaOL/Produto-Tensorialv2" target="_blank" rel="noopener" class="project-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55l-.01-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17a10.92 10.92 0 012.87-.39c.97 0 1.95.13 2.87.39 2.18-1.48 3.15-1.17 3.15-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.07.78 2.15l-.01 3.19c0 .31.21.66.79.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z" />
+                        </svg>
+                        GitHub
+                    </a>
+                </div>
+            </article>
+
+            <!-- PROJETO 4 -->
+            <article class="project-card reveal reveal-delay-3">
+                <span class="project-number">#004</span>
+                <h3>Quarto Projeto</h3>
+                <p class="project-desc">
+                    Continue adicionando projetos conforme sua trajetória avança. Não precisa ser complexo — demonstre
+                    raciocínio e curiosidade.
+                </p>
+                <div class="tech-stack">
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/SEU_USUARIO/REPO" target="_blank" rel="noopener" class="project-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55l-.01-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17a10.92 10.92 0 012.87-.39c.97 0 1.95.13 2.87.39 2.18-1.48 3.15-1.17 3.15-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.07.78 2.15l-.01 3.19c0 .31.21.66.79.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z" />
+                        </svg>
+                        GitHub
+                    </a>
+                    <a href="#" class="project-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                        </svg>
+                        Demo
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" aria-label="Sobre mim">
+        <div class="section-header reveal">
+            <h2>Sobre</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="about-grid">
+
+            <!-- Sidebar: foto + infos rápidas -->
+            <aside class="about-sidebar reveal">
+                <div class="avatar-wrap">
+                    <div class="avatar">
+                        <div class="avatar-placeholder">
+
+
+                            <img src="/assets/images/foto-Recnplay.jpeg" alt="Seu Nome"
+                                style="width:100%;height:100%;object-fit:cover;">
+
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg>
+                            <p>Sua foto aqui</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-sidebar-info">
+                    <!-- ✏️ Seus dados reais -->
+                    <div class="info-row"><span class="label">Cidade</span><span>Recife, PE</span></div>
+                    <div class="info-row"><span class="label">Faculdade</span><span>CESAR School</span></div>
+                    <div class="info-row"><span class="label">Período</span><span>3° Período</span></div>
+                    <div class="info-row"><span class="label">Email</span><span>meso@cesar.school</span></div>
+                </div>
+            </aside>
+
+            <!-- Corpo da seção Sobre -->
+            <div class="about-body">
+
+                <div class="reveal">
+                    <p class="label" style="margin-bottom:.75rem;">Quem sou</p>
+                    <!-- ✏️ Sua apresentação pessoal -->
+                    <p>
+                        Olá! Sou <strong>Maria Eduarda Souza de Oliveira</strong>.
+                    </p>
+
+                    <p>
+                        Acredito que a tecnologia só atinge seu verdadeiro potencial quando é compreendida e construída
+                        em conjunto. Sou estudante de Ciência da Computação na CESAR School, em constante construção
+                        prática do que aprendo, transformando teoria em soluções reais, colaborativas e orientadas a
+                        impacto.
+                    </p>
+
+                    <p>
+                        Atuo no CESAR School, onde vivencio ambientes ágeis e multidisciplinares, desenvolvendo não só
+                        software, mas também visão de produto e trabalho em equipe.
+                    </p>
+
+                    <p>
+                        Como monitora de <strong>Introdução à Computação e Robótica</strong> e palestrante no
+                        <strong>RecnPlay</strong>, desenvolvi um diferencial que levo para tudo que faço: a capacidade
+                        de traduzir complexidade técnica em algo claro, acessível e útil. Acredito que tecnologia só
+                        gera valor quando é compreendida e compartilhada.
+                    </p>
+
+                    <p>
+                        Tenho experiência com <strong>desenvolvimento de software</strong>, <strong>Git/GitHub</strong>
+                        e <strong>robótica</strong>, sempre guiada por curiosidade, autonomia e responsabilidade com o
+                        que entrego.
+                    </p>
+
+                    <p>
+                        Busco crescer em ambientes que valorizem <strong>inovação</strong>, <strong>aprendizado
+                            contínuo</strong> e <strong>colaboração genuína</strong>.
+                    </p>
+
+                    <p>
+                        Meu objetivo é evoluir como desenvolvedora que não apenas constrói soluções, mas também conecta
+                        pessoas ao conhecimento que as torna possíveis.
+                    </p>
+                    <br>
+                    <p>Acredito que tecnologia é uma ferramenta poderosa para <strong>impactar vidas</strong>,
+                        e quero fazer parte disso. Ainda estou no início da jornada, mas aprendo rápido
+                        e me dedico de verdade a cada projeto que abraço.</p>
+                </div>
+
+                <div class="reveal reveal-delay-1">
+                    <p class="label" style="margin-bottom:1rem;">Trajetória</p>
+                    <div class="timeline">
+                        <!-- ✏️ Ajuste datas e descrições -->
+                        <div class="timeline-item">
+                            <span class="timeline-year">2025</span>
+                            <div class="timeline-content">
+                                <h4>Ingresso na faculdade</h4>
+                                <p>Comecei o curso de Ciência da Computação e dei os primeiros passos com lógica de
+                                    programação, cálculo e algoritmos.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-year">2025</span>
+                            <div class="timeline-content">
+                                <h4>Primeiro projeto pessoal</h4>
+                                <p>Criei meu primeiro projeto fora do currículo obrigatório — uma experiência que mudou
+                                    minha forma de aprender.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-year">2025</span>
+                            <div class="timeline-content">
+                                <h4>Aprofundamento técnico</h4>
+                                <p>Mergulhei em estruturas de dados, POO e desenvolvimento web, além de começar a
+                                    explorar projetos colaborativos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal reveal-delay-2">
+                    <p class="label" style="margin-bottom:1rem;">Habilidades técnicas</p>
+                    <div class="skills-grid">
+                        <!-- ✏️ Suas tecnologias reais -->
+                        <div class="skill-group">
+                            <h4>Linguagens</h4>
+                            <ul>
+                                <li>Python</li>
+                                <li>Java</li>
+                                <li>C / C++</li>
+                                <li>JavaScript</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h4>Web</h4>
+                            <ul>
+                                <li>HTML5 &amp; CSS3</li>
+                                <li>JavaScript básico</li>
+                                <li>Git &amp; GitHub</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h4>Conceitos</h4>
+                            <ul>
+                                <li>Algoritmos</li>
+                                <li>Estruturas de Dados</li>
+                                <li>POO</li>
+                                <li>Banco de Dados</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h4>Ferramentas</h4>
+                            <ul>
+                                <li>VS Code</li>
+                                <li>Linux / Terminal</li>
+                                <li>GitHub</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal reveal-delay-3">
+                    <p class="label" style="margin-bottom:1rem;">Áreas de interesse</p>
+                    <!-- ✏️ Seus interesses reais -->
+                    <div class="interests">
+                        <span class="interest-tag">Inteligência Artificial</span>
+                        <span class="interest-tag">Desenvolvimento Web</span>
+                        <span class="interest-tag">Segurança Digital</span>
+                        <span class="interest-tag">Ciência de Dados</span>
+                        <span class="interest-tag">UX &amp; Design</span>
+                        <span class="interest-tag">Open Source</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" aria-label="Contato">
+        <div class="section-header reveal">
+            <h2>Contato</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="contact-grid">
+
+            <!-- Canais diretos -->
+            <div class="contact-intro reveal">
+                <h3>Vamos nos <em style="font-style:italic;color:var(--accent)">conectar?</em></h3>
+                <p>
+                    Estou sempre aberta a conversas sobre tecnologia, oportunidades de estágio,
+                    projetos colaborativos ou simplesmente trocar ideias. Manda uma mensagem!
+                </p>
+                <div class="contact-channels">
+                    <!-- ✏️ Seus dados reais -->
+                    <a href="mailto:cc.mariaeduardasouza@gmail.com" class="channel-link">
+                        <div class="channel-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                        </div>
+                        <div class="channel-info">
+                            <span class="label">Email</span>
+                            <strong>cc.mariaeduardasouza@gmail.com</strong>
+                        </div>
+                        <span class="channel-arrow">→</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/eduardasouzaol" target="_blank" rel="noopener"
+                        class="channel-link">
+                        <div class="channel-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </div>
+                        <div class="channel-info">
+                            <span class="label">LinkedIn</span>
+                            <strong>linkedin.com/in/eduardasouzaol</strong>
+                        </div>
+                        <span class="channel-arrow">→</span>
+                    </a>
+                    <a href="https://github.com/EduardaSouzaOL" target="_blank" rel="noopener" class="channel-link">
+                        <div class="channel-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55l-.01-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17a10.92 10.92 0 012.87-.39c.97 0 1.95.13 2.87.39 2.18-1.48 3.15-1.17 3.15-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.07.78 2.15l-.01 3.19c0 .31.21.66.79.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z" />
+                            </svg>
+                        </div>
+                        <div class="channel-info">
+                            <span class="label">GitHub</span>
+                            <strong>github.com/EduardaSouzaOL</strong>
+                        </div>
+                        <span class="channel-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Formulário -->
+            <div class="reveal reveal-delay-2">
+                <p class="label" style="margin-bottom:1.25rem;">Ou deixe uma mensagem</p>
+                <!--
+            ✏️ Para ativar o envio:
+            1. Crie conta em https://formspree.io
+            2. Gere um formulário e copie o ID
+            3. Substitua SEU_ID abaixo
+            -->
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/SEU_ID" method="POST"
+                    novalidate>
+                    <div class="form-group">
+                        <label for="name">Seu nome</label>
+                        <input type="text" id="name" name="name" placeholder="Maria Silva" required
+                            autocomplete="name" />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Seu email</label>
+                        <input type="email" id="email" name="email" placeholder="maria@email.com" required
+                            autocomplete="email" />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" placeholder="Olá! Quero conversar sobre..."
+                            required></textarea>
+                    </div>
+                    <div class="form-feedback" id="formFeedback" aria-live="polite"></div>
+                    <button type="submit" class="btn btn-primary form-submit" id="submitBtn">
+                        Enviar mensagem
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" width="14"
+                            height="14">
+                            <path
+                                d="M2.87 2.298a.75.75 0 00-.812 1.22l3.65 2.44L2 9.75a.75.75 0 00.63 1.37l13.25-5.5a.75.75 0 000-1.37L2.87 2.298z" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <!-- ✏️ Seu nome -->
+        <p>© 2026 <strong>Maria Eduarda Souza de Oliveira</strong> · Feito com curiosidade e muito café.</p>
+        <p style="opacity:.5">Ciência da Computação · 3° Período</p>
+    </footer>
+
+    <!-- Script externo — sempre no final do <body> -->
+    <script src="/js/script.js"></script>
+
+</body>
+
+</html>
