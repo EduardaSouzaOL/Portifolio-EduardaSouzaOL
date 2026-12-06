@@ -6,7 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Eduarda Souza · Portfólio</title>
     <meta name="author" content="Maria Eduarda Souza de Oliveira" />
-    <meta name="description" content="Portfólio de Eduarda Souza, estudante de Ciência da Computação na CESAR School." />
+    <meta name="description" content="Eduarda Souza: desenvolvedora full stack em formação e pesquisadora no CESAR. 1º lugar no HACKA/TS 2026. Procuro estágio em desenvolvimento." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://eduardasouzaol.github.io/Portifolio-EduardaSouzaOL/" />
+    <meta property="og:title" content="Eduarda Souza · Desenvolvedora full stack em formação" />
+    <meta property="og:description" content="Pesquisadora no CESAR, tech lead nos projetos em grupo e 1º lugar no HACKA/TS 2026. Procuro estágio em desenvolvimento." />
+    <meta property="og:image" content="https://eduardasouzaol.github.io/Portifolio-EduardaSouzaOL/img/foto-em-pe-900.jpg" />
+    <meta property="og:image:alt" content="Eduarda Souza em pé, sorrindo, de crachá laranja no hall do CESAR School" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#000000" />
 
     <!-- Fontes da identidade visual: Inter (títulos e texto), IBM Plex Mono (legendas) e Boldonse (assinatura) -->
@@ -29,9 +37,11 @@
             <a href="#inicio" class="brand">Eduarda Souza</a>
             <ul class="nav-links" role="list">
                 <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#experiencia">Experiência</a></li>
                 <li><a href="#sobre">Sobre</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
+            <a href="curriculo-eduarda-souza.pdf" class="nav-cv" download>Currículo <span aria-hidden="true">↓</span><span class="sr-only"> (PDF)</span></a>
         </nav>
     </header>
 
@@ -42,12 +52,22 @@
             <div class="hero-text">
                 <p class="eyebrow eyebrow--long">PORTFÓLIO / CIÊNCIA DA COMPUTAÇÃO</p>
                 <h1 class="hero-title">Eduarda<br />Souza.</h1>
-                <p class="lead">Estudante de Ciência da Computação e pesquisadora no CESAR</p>
-                <p class="muted hero-sub">Apaixonada por tecnologia e em construção constante: explorando algoritmos, design e tudo que o mundo da computação tem a oferecer.</p>
+                <p class="status"><span class="status-dot" aria-hidden="true"></span>Procurando estágio em desenvolvimento</p>
+                <p class="lead">Desenvolvedora full stack em formação e pesquisadora no CESAR. Lidero times para tirar produtos digitais do problema à entrega.</p>
+                <ul class="proofs" role="list" aria-label="Destaques">
+                    <li><strong>1º lugar</strong><span>HACKA/TS 2026 · pessoa destaque</span></li>
+                    <li><strong>Tech lead</strong><span>nos projetos em grupo</span></li>
+                    <li><strong>Full stack</strong><span>Medbooker · CESAR</span></li>
+                </ul>
                 <div class="actions">
                     <a href="#projetos" class="btn btn--primary">Ver projetos <span aria-hidden="true">↓</span></a>
-                    <a href="#contato" class="btn btn--ghost">Falar comigo</a>
+                    <a href="curriculo-eduarda-souza.pdf" class="btn btn--ghost" download>Baixar currículo <span aria-hidden="true">↓</span><span class="sr-only"> (PDF)</span></a>
                 </div>
+                <p class="hero-links">
+                    <a href="https://github.com/EduardaSouzaOL" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+                    <a href="https://www.linkedin.com/in/eduardasouzaol" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+                    <a href="#contato">Falar comigo</a>
+                </p>
             </div>
             <figure class="portrait">
                 <img src="img/foto-em-pe-600.jpg"
@@ -64,15 +84,13 @@
                 <header class="section-intro reveal">
                     <p class="eyebrow eyebrow--plain">01 / PROJETOS</p>
                     <h2 id="projetos-titulo" class="section-title">Projetos selecionados</h2>
-                    <p class="muted">Do problema à decisão de projeto: o que construí, por que e com quem.</p>
+                    <p class="muted"><strong class="em">Os dois primeiros mostram meu melhor trabalho:</strong> o problema, o meu papel, o resultado e as decisões de projeto.</p>
                     <a href="#todos-projetos" class="btn btn--light">Ver todos os projetos <span aria-hidden="true">↓</span></a>
                 </header>
 
-                <ul class="carousel" role="list" tabindex="0" aria-label="Carrossel de projetos: role para o lado ou use a lista Todos os projetos">
-
+                <ul class="featured" role="list" aria-label="Projetos em destaque">
                     <!-- 01 — BROTOLAB -->
-                    <li class="slide" aria-roledescription="slide" aria-label="1 de 5">
-                        <p class="slide-meta" aria-hidden="true"><span>01 / 05</span><span class="hint-desktop">Role para o lado</span><span class="hint-touch">Deslize para o lado</span></p>
+                    <li>
                     <article class="project-card">
                         <figure class="project-cover project-cover--photo">
                             <img src="img/brotolab-premiacao-1400.jpg"
@@ -82,8 +100,9 @@
                             <figcaption class="fig-caption"><span>FIG. 01 / HACKA/TS 2026</span><span class="fig-code">ES—01</span></figcaption>
                         </figure>
                         <div class="project-body">
-                            <p class="project-kicker">01 / HACKATHON · DESTAQUE</p>
+                            <p class="project-kicker">01 / HACKATHON · 1º LUGAR</p>
                             <h3 class="project-title">BROTOLAB</h3>
+                            <p class="role"><span>Meu papel</span>Tech lead · front-end no Kodiak</p>
                             <p class="project-desc">O Conecta Recife mostrando o serviço certo antes de você procurar.
                                 1º lugar no Desafio 1, maior nota geral do HACKA/TS 2026 e uma das 4 pessoas destaque.</p>
                             <div class="decision">
@@ -102,8 +121,7 @@
                     </li>
 
                     <!-- 02 — Medbooker -->
-                    <li class="slide" aria-roledescription="slide" aria-label="2 de 5">
-                        <p class="slide-meta" aria-hidden="true"><span>02 / 05</span><span class="hint-desktop">Role para o lado</span><span class="hint-touch">Deslize para o lado</span></p>
+                    <li>
                     <article class="project-card">
                         <figure class="project-cover">
                             <img src="img/identidade/circuito.svg" width="520" height="260" alt="" />
@@ -112,21 +130,31 @@
                         <div class="project-body">
                             <p class="project-kicker">02 / CESAR · ATUAL</p>
                             <h3 class="project-title">Medbooker</h3>
-                            <p class="project-desc">Produto digital na área de saúde, desenvolvido no CESAR. Atuo como
-                                desenvolvedora full stack.</p>
+                            <p class="role"><span>Meu papel</span>Desenvolvedora full stack</p>
+                            <p class="project-desc">Produto digital na área de saúde, desenvolvido no CESAR e já no ar.</p>
                             <ul class="tags" role="list">
                                 <li>Full stack</li>
                                 <li>Saúde digital</li>
                                 <li>CESAR</li>
                             </ul>
-                            <button type="button" class="btn btn--dark" data-open="modal-medbooker" aria-haspopup="dialog"><span class="sr-only">Ver </span>Detalhes do Medbooker <span class="arrow" aria-hidden="true">↗</span></button>
+                            <div class="card-actions">
+                                <button type="button" class="btn btn--dark" data-open="modal-medbooker" aria-haspopup="dialog"><span class="sr-only">Ver </span>Detalhes do Medbooker <span class="arrow" aria-hidden="true">↗</span></button>
+                                <a href="https://medbooker.com.br/index.php" target="_blank" rel="noopener" class="card-link">Site do Medbooker <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+                            </div>
                         </div>
                     </article>
                     </li>
 
+                </ul>
+
+                <div class="others-head">
+                    <h3 class="others-title">Outros projetos</h3>
+                </div>
+                <ul class="carousel" role="list" tabindex="0" aria-label="Carrossel de outros projetos: role para o lado ou use a lista Todos os projetos">
+
                     <!-- 03 — Jornal do Commercio -->
-                    <li class="slide" aria-roledescription="slide" aria-label="3 de 5">
-                        <p class="slide-meta" aria-hidden="true"><span>03 / 05</span><span class="hint-desktop">Role para o lado</span><span class="hint-touch">Deslize para o lado</span></p>
+                    <li class="slide" aria-roledescription="slide" aria-label="1 de 3">
+                        <p class="slide-meta" aria-hidden="true"><span>01 / 03</span><span class="hint-desktop">Role para o lado</span><span class="hint-touch">Deslize para o lado</span></p>
                     <article class="project-card">
                         <figure class="project-cover project-cover--photo">
                             <img src="jornal-commercio.jpg" width="800" height="525" loading="lazy"
@@ -136,6 +164,7 @@
                         <div class="project-body">
                             <p class="project-kicker">03 / WEB · DJANGO</p>
                             <h3 class="project-title">Portal Jornal do Commercio</h3>
+                            <p class="role"><span>Meu papel</span>Tech lead</p>
                             <p class="project-desc">O portal perdia engajamento por jornadas longas e uma interface pouco
                                 atrativa. Redesenhamos o caminho do leitor até o conteúdo.</p>
                             <div class="decision">
@@ -153,8 +182,8 @@
                     </li>
 
                     <!-- 04 — MesoShell -->
-                    <li class="slide" aria-roledescription="slide" aria-label="4 de 5">
-                        <p class="slide-meta" aria-hidden="true"><span>04 / 05</span><span class="hint-desktop">Role para o lado</span><span class="hint-touch">Deslize para o lado</span></p>
+                    <li class="slide" aria-roledescription="slide" aria-label="2 de 3">
+                        <p class="slide-meta" aria-hidden="true"><span>02 / 03</span><span class="hint-desktop">Role para o lado</span><span class="hint-touch">Deslize para o lado</span></p>
                     <article class="project-card">
                         <figure class="project-cover">
                             <img src="img/identidade/sinal-digital.svg" width="428" height="214" alt="" />
@@ -176,8 +205,8 @@
                     </li>
 
                     <!-- 05 — Produto Tensorial -->
-                    <li class="slide" aria-roledescription="slide" aria-label="5 de 5">
-                        <p class="slide-meta" aria-hidden="true"><span>05 / 05</span><span class="hint-desktop">Role para o lado</span><span class="hint-touch">Deslize para o lado</span></p>
+                    <li class="slide" aria-roledescription="slide" aria-label="3 de 3">
+                        <p class="slide-meta" aria-hidden="true"><span>03 / 03</span><span class="hint-desktop">Role para o lado</span><span class="hint-touch">Deslize para o lado</span></p>
                     <article class="project-card">
                         <figure class="project-cover">
                             <img src="img/identidade/rede-de-nos.svg" width="550" height="275" alt="" />
@@ -217,12 +246,86 @@
             </div>
         </section>
 
+        <!-- EXPERIÊNCIA -->
+        <section id="experiencia" class="section section--divided" aria-labelledby="experiencia-titulo">
+            <div class="container">
+                <header class="section-intro reveal">
+                    <p class="eyebrow eyebrow--plain">02 / EXPERIÊNCIA</p>
+                    <h2 id="experiencia-titulo" class="section-title">Experiência</h2>
+                    <p class="muted"><strong class="em">Pesquisadora no CESAR desde outubro de 2026</strong>, monitora na CESAR School e tech lead nos projetos em grupo.</p>
+                </header>
+                <div class="about-details about-details--top">
+                    <div class="reveal">
+                        <p class="eyebrow eyebrow--plain">TRAJETÓRIA · MAIS RECENTE PRIMEIRO</p>
+                        <ol class="timeline">
+                            <li><span class="timeline-year">2026</span>
+                                <div><h3>Pesquisadora no CESAR</h3>
+                                    <p>Desde outubro, no time da Luciana Bazante: prospecção comercial, produtos digitais e desenvolvimento full stack do Medbooker.</p></div></li>
+                            <li><span class="timeline-year">2026</span>
+                                <div><h3>HACKA/TS 2026</h3>
+                                    <p>Com o BROTOLAB: 1º lugar no Desafio 1 (Conecta Recife), maior nota geral do evento e uma das 4 pessoas destaque.</p></div></li>
+                            <li><span class="timeline-year">2026</span>
+                                <div><h3>Java e React</h3>
+                                    <p>Projeto em desenvolvimento com Java e React.</p></div></li>
+                            <li><span class="timeline-year">2026</span>
+                                <div><h3>FORJA</h3>
+                                    <p>Aprovada no processo seletivo da FORJA para desenvolvimento com Unity.</p></div></li>
+                            <li><span class="timeline-year">2025</span>
+                                <div><h3>REC'n'Play</h3>
+                                    <p>Participação no REC'n'Play com prática de desenvolvimento de jogos.</p></div></li>
+                        </ol>
+                        <details class="timeline-more">
+                            <summary>Ver trajetória completa</summary>
+                            <ol class="timeline" start="6">
+                            <li><span class="timeline-year">2025</span>
+                                <div><h3>Programação de jogos</h3>
+                                    <p>Jogo em C com a biblioteca Raylib.</p></div></li>
+                            <li><span class="timeline-year">2025</span>
+                                <div><h3>Desenvolvimento web</h3>
+                                    <p>Django e Python em projetos para o Jornal do Commercio e o delivery Sushi Em Casa.</p></div></li>
+                            <li><span class="timeline-year">2025</span>
+                                <div><h3>Monitoria</h3>
+                                    <p>Monitora de Introdução à Computação e Robótica na CESAR School, a convite do docente Erick Simões.</p></div></li>
+                            <li><span class="timeline-year">2025</span>
+                                <div><h3>Ingresso na faculdade</h3>
+                                    <p>Primeiros passos com lógica de programação, cálculo e algoritmos em Ciência da Computação.</p></div></li>
+                            </ol>
+                        </details>
+                    </div>
+
+                    <div class="reveal">
+                        <p class="eyebrow eyebrow--plain">HABILIDADES</p>
+                        <div class="skills">
+                            <div><h3>Linguagens</h3>
+                                <ul role="list"><li>Python</li><li>Java</li><li>C / C++</li><li>JavaScript</li><li>C#</li></ul></div>
+                            <div><h3>Web</h3>
+                                <ul role="list"><li>HTML5 e CSS3</li><li>JavaScript básico</li><li>Git e GitHub</li><li>Unity</li></ul></div>
+                            <div><h3>Conceitos</h3>
+                                <ul role="list"><li>Algoritmos</li><li>Estruturas de dados</li><li>POO</li><li>Banco de dados</li></ul></div>
+                            <div><h3>Ferramentas</h3>
+                                <ul role="list"><li>VS Code</li><li>Linux / Terminal</li><li>GitHub</li><li>Figma</li></ul></div>
+                        </div>
+                        <p class="eyebrow eyebrow--plain interests-label">ÁREAS DE INTERESSE</p>
+                        <ul class="tags tags--dark" role="list">
+                            <li>Inteligência Artificial</li>
+                            <li>Desenvolvimento Web</li>
+                            <li>Cibersegurança</li>
+                            <li>Segurança Digital</li>
+                            <li>Ciência de Dados</li>
+                            <li>UX e Design</li>
+                            <li>Open Source</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- SOBRE -->
         <section id="sobre" class="section section--pattern section--divided" aria-labelledby="sobre-titulo">
             <div class="container">
                 <div class="about-grid">
                     <div class="about-text reveal">
-                        <p class="eyebrow">02 / SOBRE</p>
+                        <p class="eyebrow">03 / SOBRE</p>
                         <h2 id="sobre-titulo" class="section-title">Sobre mim</h2>
                         <p class="lead">Sou Maria Eduarda Souza de Oliveira, estudante do 5º período de Ciência da Computação na CESAR School e pesquisadora no CESAR.</p>
                         <div class="prose">
@@ -278,64 +381,6 @@
                     </div>
                 </div>
 
-                <div class="about-details">
-                    <div class="reveal">
-                        <p class="eyebrow eyebrow--plain">TRAJETÓRIA</p>
-                        <ol class="timeline">
-                            <li><span class="timeline-year">2025</span>
-                                <div><h3>Ingresso na faculdade</h3>
-                                    <p>Primeiros passos com lógica de programação, cálculo e algoritmos em Ciência da Computação.</p></div></li>
-                            <li><span class="timeline-year">2025</span>
-                                <div><h3>Monitoria</h3>
-                                    <p>Monitora de Introdução à Computação e Robótica na CESAR School, a convite do docente Erick Simões.</p></div></li>
-                            <li><span class="timeline-year">2025</span>
-                                <div><h3>Desenvolvimento web</h3>
-                                    <p>Django e Python em projetos para o Jornal do Commercio e o delivery Sushi Em Casa.</p></div></li>
-                            <li><span class="timeline-year">2025</span>
-                                <div><h3>Programação de jogos</h3>
-                                    <p>Jogo em C com a biblioteca Raylib.</p></div></li>
-                            <li><span class="timeline-year">2025</span>
-                                <div><h3>REC'n'Play</h3>
-                                    <p>Participação no REC'n'Play com prática de desenvolvimento de jogos.</p></div></li>
-                            <li><span class="timeline-year">2026</span>
-                                <div><h3>FORJA</h3>
-                                    <p>Aprovada no processo seletivo da FORJA para desenvolvimento com Unity.</p></div></li>
-                            <li><span class="timeline-year">2026</span>
-                                <div><h3>Java e React</h3>
-                                    <p>Projeto em desenvolvimento com Java e React.</p></div></li>
-                            <li><span class="timeline-year">2026</span>
-                                <div><h3>HACKA/TS 2026</h3>
-                                    <p>Com o BROTOLAB: 1º lugar no Desafio 1 (Conecta Recife), maior nota geral do evento e uma das 4 pessoas destaque.</p></div></li>
-                            <li><span class="timeline-year">2026</span>
-                                <div><h3>Pesquisadora no CESAR</h3>
-                                    <p>Desde outubro, no time da Luciana Bazante: prospecção comercial, produtos digitais e desenvolvimento full stack do Medbooker.</p></div></li>
-                        </ol>
-                    </div>
-
-                    <div class="reveal">
-                        <p class="eyebrow eyebrow--plain">HABILIDADES</p>
-                        <div class="skills">
-                            <div><h3>Linguagens</h3>
-                                <ul role="list"><li>Python</li><li>Java</li><li>C / C++</li><li>JavaScript</li><li>C#</li></ul></div>
-                            <div><h3>Web</h3>
-                                <ul role="list"><li>HTML5 e CSS3</li><li>JavaScript básico</li><li>Git e GitHub</li><li>Unity</li></ul></div>
-                            <div><h3>Conceitos</h3>
-                                <ul role="list"><li>Algoritmos</li><li>Estruturas de dados</li><li>POO</li><li>Banco de dados</li></ul></div>
-                            <div><h3>Ferramentas</h3>
-                                <ul role="list"><li>VS Code</li><li>Linux / Terminal</li><li>GitHub</li><li>Figma</li></ul></div>
-                        </div>
-                        <p class="eyebrow eyebrow--plain interests-label">ÁREAS DE INTERESSE</p>
-                        <ul class="tags tags--dark" role="list">
-                            <li>Inteligência Artificial</li>
-                            <li>Desenvolvimento Web</li>
-                            <li>Cibersegurança</li>
-                            <li>Segurança Digital</li>
-                            <li>Ciência de Dados</li>
-                            <li>UX e Design</li>
-                            <li>Open Source</li>
-                        </ul>
-                    </div>
-                </div>
             </div>
         </section>
 
@@ -345,7 +390,7 @@
                 <div class="contact-card">
                 <div class="contact-grid">
                     <div class="reveal">
-                        <p class="eyebrow">03 / CONTATO</p>
+                        <p class="eyebrow">04 / CONTATO</p>
                         <h2 id="contato-titulo" class="section-title">Vamos conversar?</h2>
                         <p class="muted">Estou sempre aberta a conversas sobre tecnologia, oportunidades de estágio, projetos colaborativos ou simplesmente trocar ideias. Manda uma mensagem!</p>
 
@@ -432,7 +477,7 @@
             </div>
             <div>
                 <h3>Minha parte</h3>
-                <p>As telas nasceram no Figma e eu levei o design para o front-end no <strong>Kodiak</strong>, a
+                <p>Fui a <strong>tech lead</strong> do time. As telas nasceram no Figma e eu levei o design para o front-end no <strong>Kodiak</strong>, a
                     plataforma da BBTS. As regras ficam no servidor e as telas mostram só o que a API devolve. Enquanto o
                     app tomava forma, testávamos o fluxo e corrigíamos hierarquia e usabilidade direto no código.</p>
             </div>
@@ -467,6 +512,9 @@
                     comercial e dos produtos digitais.</p>
             </div>
             <ul class="tags" role="list"><li>Full stack</li><li>Saúde digital</li><li>Produto digital</li><li>Prospecção comercial</li></ul>
+            <div class="modal-links">
+                <a href="https://medbooker.com.br/index.php" target="_blank" rel="noopener" class="btn btn--dark">Site do Medbooker <span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+            </div>
         </div>
     </dialog>
 
@@ -476,7 +524,7 @@
             <button type="button" class="btn btn--dark btn--close" data-close>Fechar <span aria-hidden="true">×</span></button>
         </div>
         <h2 class="modal-title" id="modal-jc-titulo">Portal Jornal do Commercio</h2>
-        <p class="modal-sub">Projeto acadêmico com cliente real</p>
+        <p class="modal-sub">Projeto acadêmico com cliente real · eu fui a tech lead do time</p>
         <div class="modal-visual modal-visual--photo">
             <img src="jornal-commercio.jpg" width="800" height="525" loading="lazy" alt="Mockup da home logada do portal do Jornal do Commercio" />
         </div>

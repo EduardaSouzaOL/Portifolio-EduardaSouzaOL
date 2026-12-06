@@ -13,11 +13,12 @@ Site estático de portfólio com design moderno e responsivo, contendo seções 
 ## ✨ Funcionalidades
 
 - **Identidade visual própria** (Figma): preto, branco quente, laranja, azul e vermelho, com a estampa tecnológica de fundo
-- **Pop-ups "Saiba mais"** com os detalhes de cada projeto
+- **Abertura pensada para avaliadores**: frase de valor, provas (1º lugar no HACKA/TS 2026, tech lead, full stack no Medbooker) e botão de currículo
+- **Currículo em PDF** (`curriculo-eduarda-souza.pdf`, gerado de `cv/curriculo.html` com `node cv/gerar-pdf.js`)
+- **Projetos em destaque** (BROTOLAB e Medbooker) com o meu papel, e carrossel com os outros projetos
+- **Pop-ups "Detalhes"** com o problema, a solução e a minha parte em cada projeto
 - **Navegação responsiva**
-- **Seção Hero** com chamadas para ação
-- **Grid de projetos** com destaque para o projeto principal
-- **Linha do tempo** com trajetória acadêmica e profissional
+- **Seção Experiência** com a trajetória do mais recente para o mais antigo
 - **Formulário de contato** integrado via [Formspree](https://formspree.io)
 - **Animações de reveal** ao rolar a página
 - **Links diretos** para GitHub, LinkedIn e e-mail

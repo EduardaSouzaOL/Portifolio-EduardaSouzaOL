@@ -661,3 +661,84 @@ body.modal-open { overflow: hidden; }
 @media (prefers-reduced-motion: no-preference) {
   .carousel { scroll-behavior: smooth; }
 }
+
+/* ============================================================
+   RETENÇÃO DE AVALIADORES (spec 2026-12-retencao-avaliadores)
+============================================================ */
+.nav-cv {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 18px;
+  border-radius: 48px; background: var(--laranja); color: var(--preto);
+  font-weight: 700; font-size: 14px; white-space: nowrap;
+  transition: background-color .18s var(--ease);
+}
+.nav-cv:hover { background: #F5A33A; }
+
+.status {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 6px 14px 6px 12px; border: 1px solid #2A2425; border-radius: 48px; background: rgba(20, 17, 18, .88);
+  font-family: var(--mono); font-size: 13px; line-height: 20px; color: var(--branco-quente);
+}
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--laranja); box-shadow: 0 0 0 4px rgba(233, 142, 18, .25); }
+
+.proofs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; width: 100%; max-width: 640px; border-block: 1px solid var(--linha); }
+.proofs li { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px 14px 0; }
+.proofs li + li { padding-left: 16px; border-left: 1px solid var(--linha); }
+.proofs strong { font-weight: 900; font-size: clamp(20px, 2.2vw, 26px); line-height: 1.1; text-transform: uppercase; letter-spacing: -.02em; color: var(--laranja); }
+.proofs span { font-size: 13px; line-height: 18px; color: var(--cinza-claro); }
+
+.hero-links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.hero-links a {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px;
+  font-weight: 600; font-size: 15px; color: var(--cinza-claro);
+  text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--borda-campo);
+}
+.hero-links a:hover { color: var(--branco-quente); text-decoration-color: var(--laranja); }
+
+.em { color: var(--branco-quente); font-weight: 600; }
+
+.role {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;
+  font-weight: 700; font-size: 16px; line-height: 22px;
+}
+.role span {
+  font-family: var(--mono); font-weight: 500; font-size: 12px; line-height: 18px;
+  text-transform: uppercase; color: var(--marrom);
+}
+
+.featured { display: flex; flex-direction: column; gap: 24px; }
+.others-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin: 64px 0 16px; }
+.others-title { font-weight: 900; font-size: clamp(24px, 3vw, 36px); line-height: 1; text-transform: uppercase; letter-spacing: -.02em; }
+
+.about-details--top { margin-top: 0; }
+.timeline-more { margin-top: 4px; }
+.timeline-more summary {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin: 8px 0;
+  cursor: pointer; font-weight: 600; color: var(--branco-quente);
+  text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--laranja);
+}
+.timeline-more summary::marker { color: var(--laranja); }
+.timeline-more .timeline li:first-child { border-top: 0; }
+
+@media (max-width: 900px) {
+  .nav-cv { display: none; }
+}
+@media (max-width: 520px) {
+  .proofs { grid-template-columns: 1fr; border-bottom: 0; }
+  .proofs li, .proofs li + li { padding: 12px 0; border-left: 0; border-bottom: 1px solid var(--linha); flex-direction: row; align-items: baseline; gap: 10px; }
+  .proofs strong { font-size: 20px; }
+  .actions .btn { flex: 1 1 auto; justify-content: center; }
+}
+.card-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
+.card-link {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px;
+  font-weight: 600; color: var(--preto);
+  text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--laranja);
+}
+.card-link:hover { color: var(--marrom); }
+@media (max-width: 600px) {
+  .nav .brand { display: none; }
+  .nav { justify-content: center; padding: 6px; }
+}
+@media (max-width: 520px) {
+  .status { font-size: 11.5px; gap: 8px; padding: 6px 12px 6px 10px; }
+}
