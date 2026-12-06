@@ -52,6 +52,7 @@ portfolio/
 ├── index.html          # Estrutura principal da página
 ├── style.css           # Estilos e layout
 ├── script.js           # Interatividade e animações
+├── img/                 # Fotos do BROTOLAB (HACKA/TS 2026)
 ├── jornal-commercio.jpg  # Imagem do projeto Jornal do Commercio
 └── foto-Recnplay.jpeg  # Foto pessoal
 ```
