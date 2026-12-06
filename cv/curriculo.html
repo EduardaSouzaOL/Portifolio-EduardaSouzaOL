@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Currículo · Maria Eduarda Souza de Oliveira</title>
+<!-- Fonte do PDF curriculo-eduarda-souza.pdf. Para gerar de novo: node cv/gerar-pdf.js -->
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 14mm 15mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Inter, sans-serif; font-size: 10pt; line-height: 1.42; color: #1A1617; }
+  a { color: inherit; text-decoration: none; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding-bottom: 10px; border-bottom: 3px solid #E98E12; }
+  h1 { font-weight: 900; font-size: 25pt; line-height: 1; letter-spacing: -.03em; text-transform: uppercase; }
+  .tagline { margin-top: 6px; font-weight: 600; font-size: 11pt; }
+  .contact { font-family: 'IBM Plex Mono', monospace; font-size: 8.4pt; line-height: 1.6; text-align: right; color: #4E4444; white-space: nowrap; }
+  h2 { margin: 14px 0 6px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 8.6pt; letter-spacing: .06em; text-transform: uppercase; color: #804000; }
+  .item { margin-bottom: 8px; break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; gap: 12px; }
+  .row strong { font-weight: 700; }
+  .when { font-family: 'IBM Plex Mono', monospace; font-size: 8.4pt; color: #4E4444; white-space: nowrap; }
+  .sub { color: #4E4444; }
+  ul.bullets { margin-top: 2px; padding-left: 14px; }
+  ul.bullets li { margin-bottom: 1px; }
+  .highlight { padding: 8px 10px; background: #FFF4E5; border-left: 3px solid #E98E12; }
+  .skills { display: grid; grid-template-columns: 100px 1fr; gap: 3px 10px; }
+  .skills dt { font-weight: 700; }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Maria Eduarda<br />Souza de Oliveira</h1>
+      <p class="tagline">Desenvolvedora full stack em formação · pesquisadora no CESAR</p>
+    </div>
+    <p class="contact">
+      Recife, PE<br />
+      cc.mariaeduardasouza@gmail.com<br />
+      linkedin.com/in/eduardasouzaol<br />
+      github.com/EduardaSouzaOL<br />
+      eduardasouzaol.github.io/Portifolio-EduardaSouzaOL
+    </p>
+  </header>
+
+  <h2>Objetivo</h2>
+  <p>Estágio em desenvolvimento de software. Tech lead nos projetos em grupo, com experiência do design ao código em produtos digitais.</p>
+
+  <h2>Destaque</h2>
+  <div class="item highlight">
+    <div class="row"><strong>1º lugar no HACKA/TS 2026 · BROTOLAB</strong><span class="when">2026</span></div>
+    <p class="sub">1º lugar no Desafio 1 (Conecta Recife), maior nota geral do evento e uma das 4 pessoas destaque. 24h no Porto Digital, com BBTS, Stefanini e Porto Digital.</p>
+  </div>
+
+  <h2>Experiência</h2>
+  <div class="item">
+    <div class="row"><strong>Pesquisadora · CESAR</strong><span class="when">out/2026 – atual</span></div>
+    <ul class="bullets">
+      <li>Desenvolvedora full stack do <strong>Medbooker</strong>, produto digital na área de saúde (medbooker.com.br).</li>
+      <li>No time da Luciana Bazante: prospecção comercial e produtos digitais.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><strong>Monitora de Introdução à Computação e Robótica · CESAR School</strong><span class="when">2025</span></div>
+    <p class="sub">A convite do docente Erick Simões: apoio a turmas em lógica, programação e robótica.</p>
+  </div>
+
+  <h2>Projetos</h2>
+  <div class="item">
+    <div class="row"><strong>BROTOLAB · tech lead</strong><span class="when">2026</span></div>
+    <p class="sub">App que mostra ao cidadão o serviço certo do Conecta Recife antes da busca. Levei as telas do Figma para o front-end no Kodiak (BBTS), com regras no servidor e consentimento LGPD para dados de saúde.</p>
+  </div>
+  <div class="item">
+    <div class="row"><strong>Portal Jornal do Commercio · tech lead</strong><span class="when">2025</span></div>
+    <p class="sub">Projeto acadêmico com cliente real em Django/Python: recomendações por tags, perfis customizáveis, comunidades, quiz gamificado e dashboard administrativo.</p>
+  </div>
+  <div class="item">
+    <div class="row"><strong>MesoShell</strong><span class="when">C · Linux</span></div>
+    <p class="sub">Shell em C com gestão de processos, manipulação de entrada e saída e comunicação entre processos.</p>
+  </div>
+  <div class="item">
+    <div class="row"><strong>Produto Tensorial</strong><span class="when">C · OpenMP</span></div>
+    <p class="sub">Produto tensorial de várias matrizes lidas de arquivos, com memória dinâmica e zero vazamentos no Valgrind.</p>
+  </div>
+
+  <h2>Formação</h2>
+  <div class="item">
+    <div class="row"><strong>Ciência da Computação · CESAR School</strong><span class="when">2025 – atual · 5º período</span></div>
+  </div>
+
+  <h2>Habilidades</h2>
+  <dl class="skills">
+    <dt>Linguagens</dt><dd>Python, Java, C/C++, JavaScript, C#</dd>
+    <dt>Web</dt><dd>Django, HTML5, CSS3, React (em estudo)</dd>
+    <dt>Ferramentas</dt><dd>Git e GitHub, Linux/terminal, VS Code, Figma, Unity, Valgrind</dd>
+    <dt>Conceitos</dt><dd>Algoritmos, estruturas de dados, POO, banco de dados, UX</dd>
+  </dl>
+
+  <h2>Atividades</h2>
+  <ul class="bullets">
+    <li>Palestrante e participante do REC'n'Play (2025).</li>
+    <li>Aprovada no processo seletivo da FORJA para desenvolvimento com Unity (2026).</li>
+  </ul>
+</body>
+</html>
