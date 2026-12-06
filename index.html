@@ -4,599 +4,465 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- ✏️ Substitua pelo seu nome -->
-    <title>Maria Eduarda Souza de Oliveira · Portfólio</title>
-    <meta name="Name" content="Maria Eduarda Souza de Oliveira" />
-    <meta name="Description" content="Portfólio de estudante de Ciência da Computação" />
+    <title>Eduarda Souza · Portfólio</title>
+    <meta name="author" content="Maria Eduarda Souza de Oliveira" />
+    <meta name="description" content="Portfólio de Eduarda Souza, estudante de Ciência da Computação na CESAR School." />
+    <meta name="theme-color" content="#000000" />
 
-    <!-- Fontes do Google -->
+    <!-- Fontes da identidade visual: Inter (títulos e texto), IBM Plex Mono (legendas) e Boldonse (assinatura) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Boldonse&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;600;700;900&display=swap"
         rel="stylesheet" />
 
-    <!-- Folha de estilos externa -->
     <link rel="stylesheet" href="style.css" />
+    <script>document.documentElement.classList.add("js");</script>
 </head>
 
 <body>
-
-    <!-- Cursor personalizado -->
-    <div class="cursor" id="cursor"></div>
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
 
     <!-- NAVEGAÇÃO -->
-    <nav id="navbar">
-        <!-- ✏️ Suas iniciais ou apelido -->
-        <a href="#hero" class="nav-logo">Duda<span>Souza</span></a>
-        <ul class="nav-links" role="list">
-            <li><a href="#projetos">Projetos</a></li>
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#contato">Contato</a></li>
-        </ul>
-        <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
-            <span></span><span></span><span></span>
-        </button>
-    </nav>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Principal">
+            <a href="#inicio" class="brand">Eduarda Souza</a>
+            <ul class="nav-links" role="list">
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <!-- Menu mobile -->
-    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
-        <a href="#projetos" class="mobile-link">Projetos</a>
-        <a href="#sobre" class="mobile-link">Sobre</a>
-        <a href="#contato" class="mobile-link">Contato</a>
-    </div>
-    <div class="overlay" id="overlay"></div>
+    <main id="conteudo">
 
-    <!-- HERO -->
-    <section id="hero" aria-label="Apresentação">
-        <div class="hero-content">
-            <div class="hero-eyebrow">
-                <span class="dot"></span>
-                <!-- Curso e período -->
-                <span class="label">Ciência da Computação · 3° Período</span>
+        <!-- ABERTURA -->
+        <section id="inicio" class="hero container" aria-label="Apresentação">
+            <div class="hero-text">
+                <p class="eyebrow eyebrow--long">PORTFÓLIO / CIÊNCIA DA COMPUTAÇÃO</p>
+                <h1 class="hero-title">Eduarda<br />Souza.</h1>
+                <p class="lead">Estudante de Ciência da Computação</p>
+                <p class="muted">Projetos, experimentos e aprendizados em tecnologia.</p>
+                <div class="actions">
+                    <a href="#projetos" class="btn btn--primary">Ver projetos ↓</a>
+                    <a href="https://github.com/EduardaSouzaOL" target="_blank" rel="noopener" class="btn btn--ghost">GitHub ↗</a>
+                </div>
             </div>
+            <figure class="portrait">
+                <img src="foto-Recnplay.jpeg" width="904" height="1356"
+                    alt="Eduarda Souza sorrindo com um microfone na mão, como palestrante do REC'n'Play" />
+                <figcaption class="caption">01 / Retrato</figcaption>
+            </figure>
+        </section>
 
-            <h1>
-                <span class="name-block">Olá, sou</span>
-                <em>Maria Eduarda Souza de Oliveira</em>
-            </h1>
+        <!-- PROJETOS -->
+        <section id="projetos" class="section section--pattern" aria-labelledby="projetos-titulo">
+            <div class="container">
+                <header class="section-intro reveal">
+                    <p class="eyebrow eyebrow--plain">01 / PROJETOS</p>
+                    <h2 id="projetos-titulo" class="section-title">Projetos selecionados</h2>
+                    <p class="muted">Do problema à decisão de projeto: o que construí, por que e com quem.</p>
+                </header>
 
-            <p class="hero-sub">
-                Estudante apaixonada por tecnologia, em construção constante —
-                explorando algoritmos, design e tudo que o mundo da computação tem a oferecer.
-            </p>
-            <div class="hero-ctas">
-                <a href="#projetos" class="btn btn-primary">
-                    Ver projetos
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" width="14"
-                        height="14">
-                        <path
-                            d="M6.22 3.22a.75.75 0 011.06 0l4.25 4.25a.75.75 0 010 1.06l-4.25 4.25a.75.75 0 01-1.06-1.06L9.94 8 6.22 4.28a.75.75 0 010-1.06z" />
-                    </svg>
-                </a>
-                <a href="#contato" class="btn btn-outline">Falar comigo</a>
+                <div class="project-list">
+
+                    <!-- 01 — BROTOLAB -->
+                    <article class="project-card reveal">
+                        <figure class="project-cover project-cover--photo">
+                            <img src="img/brotolab-premiacao-1400.jpg"
+                                srcset="img/brotolab-premiacao-700.jpg 700w, img/brotolab-premiacao-1400.jpg 1400w"
+                                sizes="(max-width: 900px) 100vw, 550px" width="1400" height="933" loading="lazy"
+                                alt="Time do BROTOLAB no palco do HACKA/TS 2026 com os troféus da premiação" />
+                            <figcaption class="fig-caption"><span>FIG. 01 / HACKA/TS 2026</span><span class="fig-code">ES—01</span></figcaption>
+                        </figure>
+                        <div class="project-body">
+                            <p class="project-kicker">01 / HACKATHON · DESTAQUE</p>
+                            <h3 class="project-title">BROTOLAB</h3>
+                            <p class="project-desc">O Conecta Recife mostrando o serviço certo antes de você procurar.
+                                1º lugar no Desafio 1, maior nota geral do HACKA/TS 2026 e uma das 4 pessoas destaque.</p>
+                            <div class="decision">
+                                <p class="decision-label">DECISÃO DE PROJETO</p>
+                                <p>Regras no servidor: as telas mostram só o que a API devolve, e a solução escala para novos serviços por configuração.</p>
+                            </div>
+                            <ul class="tags" role="list">
+                                <li>Kodiak (BBTS)</li>
+                                <li>Figma</li>
+                                <li>GovTech</li>
+                                <li>UX</li>
+                            </ul>
+                            <button type="button" class="btn btn--dark" data-open="modal-brotolab">Saiba mais <span class="arrow" aria-hidden="true">↗</span></button>
+                        </div>
+                    </article>
+
+                    <!-- 02 — Jornal do Commercio -->
+                    <article class="project-card reveal">
+                        <figure class="project-cover project-cover--photo">
+                            <img src="jornal-commercio.jpg" loading="lazy"
+                                alt="Mockup da home logada do portal do Jornal do Commercio" />
+                            <figcaption class="fig-caption"><span>FIG. 02 / PORTAL DE NOTÍCIAS</span><span class="fig-code">ES—02</span></figcaption>
+                        </figure>
+                        <div class="project-body">
+                            <p class="project-kicker">02 / WEB · DJANGO</p>
+                            <h3 class="project-title">Portal Jornal do Commercio</h3>
+                            <p class="project-desc">O portal perdia engajamento por jornadas longas e uma interface pouco
+                                atrativa. Redesenhamos o caminho do leitor até o conteúdo.</p>
+                            <div class="decision">
+                                <p class="decision-label">DECISÃO DE PROJETO</p>
+                                <p>Encurtar a jornada com recomendações por tags e perfis customizáveis.</p>
+                            </div>
+                            <ul class="tags" role="list">
+                                <li>Django</li>
+                                <li>Python</li>
+                                <li>HTML/CSS</li>
+                            </ul>
+                            <button type="button" class="btn btn--dark" data-open="modal-jc">Saiba mais <span class="arrow" aria-hidden="true">↗</span></button>
+                        </div>
+                    </article>
+
+                    <!-- 03 — MesoShell -->
+                    <article class="project-card reveal">
+                        <figure class="project-cover">
+                            <img src="img/identidade/sinal-digital.svg" width="428" height="214" alt="" />
+                            <figcaption class="fig-caption"><span>FIG. 03 / ESTUDO VISUAL</span><span class="fig-code">ES—03</span></figcaption>
+                        </figure>
+                        <div class="project-body">
+                            <p class="project-kicker">03 / SISTEMAS · C</p>
+                            <h3 class="project-title">MesoShell</h3>
+                            <p class="project-desc">Uma interface de linha de comando focada em gerenciamento de processos e
+                                fluxos de dados em baixo nível.</p>
+                            <ul class="tags" role="list">
+                                <li>C</li>
+                                <li>Processos</li>
+                                <li>Linux</li>
+                            </ul>
+                            <button type="button" class="btn btn--dark" data-open="modal-mesoshell">Saiba mais <span class="arrow" aria-hidden="true">↗</span></button>
+                        </div>
+                    </article>
+
+                    <!-- 04 — Produto Tensorial -->
+                    <article class="project-card reveal">
+                        <figure class="project-cover">
+                            <img src="img/identidade/rede-de-nos.svg" width="550" height="275" alt="" />
+                            <figcaption class="fig-caption"><span>FIG. 04 / ESTUDO VISUAL</span><span class="fig-code">ES—04</span></figcaption>
+                        </figure>
+                        <div class="project-body">
+                            <p class="project-kicker">04 / ESTRUTURAS DE DADOS · C</p>
+                            <h3 class="project-title">Produto Tensorial</h3>
+                            <p class="project-desc">Programa em C que calcula o produto tensorial de várias matrizes lidas de
+                                arquivos de texto.</p>
+                            <div class="decision">
+                                <p class="decision-label">DECISÃO DE PROJETO</p>
+                                <p>Memória alocada dinamicamente com zero vazamentos, atestado pelo Valgrind.</p>
+                            </div>
+                            <ul class="tags" role="list">
+                                <li>C</li>
+                                <li>OpenMP</li>
+                                <li>Memória</li>
+                            </ul>
+                            <button type="button" class="btn btn--dark" data-open="modal-tensorial">Saiba mais <span class="arrow" aria-hidden="true">↗</span></button>
+                        </div>
+                    </article>
+
+                </div>
             </div>
-        </div>
-        <div class="scroll-hint" aria-hidden="true">
-            <span class="label">scroll</span>
-            <div class="scroll-line"></div>
-        </div>
-    </section>
+        </section>
 
-    <!-- PROJETOS -->
-    <section id="projetos" aria-label="Projetos">
-        <div class="section-header reveal">
-            <h2>Projetos</h2>
-            <div class="section-line"></div>
-            <span class="label">Acadêmicos &amp; Pessoais</span>
-        </div>
-        <div class="projects-grid">
+        <!-- SOBRE -->
+        <section id="sobre" class="section section--pattern section--divided" aria-labelledby="sobre-titulo">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text reveal">
+                        <p class="eyebrow">02 / SOBRE</p>
+                        <h2 id="sobre-titulo" class="section-title">Sobre mim</h2>
+                        <p class="lead">Sou Maria Eduarda Souza de Oliveira, estudante de Ciência da Computação na CESAR School.</p>
+                        <div class="prose">
+                            <p>Acredito que a tecnologia só atinge seu verdadeiro potencial quando é compreendida e
+                                construída em conjunto. Estou em constante construção prática do que aprendo,
+                                transformando teoria em soluções reais, colaborativas e orientadas a impacto.</p>
+                            <p>No CESAR School vivencio ambientes ágeis e multidisciplinares, desenvolvendo não só
+                                software, mas também visão de produto e trabalho em equipe.</p>
+                            <p>Como monitora de <strong>Introdução à Computação e Robótica</strong> e palestrante no
+                                <strong>REC'n'Play</strong>, aprendi a traduzir complexidade técnica em algo claro,
+                                acessível e útil.</p>
+                            <p>Meu objetivo é evoluir como desenvolvedora que não apenas constrói soluções, mas também
+                                conecta pessoas ao conhecimento que as torna possíveis.</p>
+                        </div>
+                        <dl class="facts">
+                            <div><dt>Cidade</dt><dd>Recife, PE</dd></div>
+                            <div><dt>Faculdade</dt><dd>CESAR School</dd></div>
+                            <div><dt>Período</dt><dd>3º período</dd></div>
+                        </dl>
+                    </div>
 
-            <!-- PROJETO DESTAQUE — BROTOLAB (HACKA/TS 2026) -->
-            <article class="project-card featured reveal">
-                <span class="featured-badge">Destaque</span>
-                <div class="project-info">
-                    <span class="project-number">#001 · HACKA/TS 2026</span>
-                    <h3>BROTOLAB: o Conecta Recife mostrando o serviço certo antes de você procurar</h3>
-                    <p class="award">&#127942; 1º lugar no Desafio 1, maior nota geral do HACKA/TS 2026 e uma das 4 pessoas destaque</p>
-                    <p class="project-meta">24h no Porto Digital, durante o REC'n'Play · BBTS, Stefanini e Porto Digital</p>
-                    <div class="project-desc">
-                        <p>O Conecta Recife reúne mais de 800 serviços numa vitrine igual para todo mundo, e saúde é o
-                            que mais leva o cidadão ao app. Partimos de duas personas: a Mariana, mãe com pouco tempo,
-                            e o Seu Antônio, 70 anos, que precisa de acompanhamento e não sabe o nome do serviço. Os
-                            dois querem marcar uma consulta, e hoje cada um se perde sozinho no menu.</p>
-                        <p class="desc-label">No BROTOLAB, a vitrine vai até a pessoa:</p>
-                        <ul class="feature-list">
-                            <li>Home em blocos, com o essencial primeiro e o motivo de cada item ("Por que vejo isso?").</li>
-                            <li>Caminhos diferentes para a mesma necessidade, conforme o momento de vida.</li>
-                            <li>Consentimento específico para dados de saúde (LGPD), sem inferir nada do comportamento.</li>
-                            <li>Acompanhamento do pedido por etapas, do agendamento à avaliação.</li>
-                            <li>Funciona até para quem ainda não tem histórico.</li>
+                    <div class="about-side reveal">
+                        <div class="terminal">
+                            <div class="terminal-bar">
+                                <img src="img/identidade/indicadores-janela.svg" width="40" height="9" alt="" />
+                                <span>terminal / sobre</span>
+                            </div>
+                            <p class="terminal-cmd">$ whoami</p>
+                            <p class="terminal-name">Eduarda Souza</p>
+                            <p class="terminal-out">computer_science_student</p>
+                        </div>
+
+                        <figure class="circuit">
+                            <figcaption class="fig-caption fig-caption--top"><span>FIG. 05 / CIRCUITO</span><span class="fig-code">ES—05</span></figcaption>
+                            <img src="img/identidade/circuito.svg" width="520" height="260" alt="" />
+                            <p class="circuit-legend">Grafismo da identidade visual</p>
+                        </figure>
+                    </div>
+                </div>
+
+                <div class="about-details">
+                    <div class="reveal">
+                        <p class="eyebrow eyebrow--plain">TRAJETÓRIA</p>
+                        <ol class="timeline">
+                            <li><span class="timeline-year">2025</span>
+                                <div><h3>Ingresso na faculdade</h3>
+                                    <p>Primeiros passos com lógica de programação, cálculo e algoritmos em Ciência da Computação.</p></div></li>
+                            <li><span class="timeline-year">2025</span>
+                                <div><h3>Monitoria</h3>
+                                    <p>Monitora de Introdução à Computação e Robótica na CESAR School, a convite do docente Erick Simões.</p></div></li>
+                            <li><span class="timeline-year">2025</span>
+                                <div><h3>Desenvolvimento web</h3>
+                                    <p>Django e Python em projetos para o Jornal do Commercio e o delivery Sushi Em Casa.</p></div></li>
+                            <li><span class="timeline-year">2025</span>
+                                <div><h3>Programação de jogos</h3>
+                                    <p>Jogo em C com a biblioteca Raylib.</p></div></li>
+                            <li><span class="timeline-year">2025</span>
+                                <div><h3>REC'n'Play</h3>
+                                    <p>Participação no REC'n'Play com prática de desenvolvimento de jogos.</p></div></li>
+                            <li><span class="timeline-year">2026</span>
+                                <div><h3>FORJA</h3>
+                                    <p>Aprovada no processo seletivo da FORJA para desenvolvimento com Unity.</p></div></li>
+                            <li><span class="timeline-year">2026</span>
+                                <div><h3>Java e React</h3>
+                                    <p>Projeto em desenvolvimento com Java e React.</p></div></li>
+                            <li><span class="timeline-year">2026</span>
+                                <div><h3>HACKA/TS 2026</h3>
+                                    <p>Com o BROTOLAB: 1º lugar no Desafio 1 (Conecta Recife), maior nota geral do evento e uma das 4 pessoas destaque.</p></div></li>
+                        </ol>
+                    </div>
+
+                    <div class="reveal">
+                        <p class="eyebrow eyebrow--plain">HABILIDADES</p>
+                        <div class="skills">
+                            <div><h3>Linguagens</h3>
+                                <ul role="list"><li>Python</li><li>Java</li><li>C / C++</li><li>JavaScript</li><li>C#</li></ul></div>
+                            <div><h3>Web</h3>
+                                <ul role="list"><li>HTML5 e CSS3</li><li>JavaScript</li><li>Git e GitHub</li><li>Unity</li></ul></div>
+                            <div><h3>Conceitos</h3>
+                                <ul role="list"><li>Algoritmos</li><li>Estruturas de dados</li><li>POO</li><li>Banco de dados</li></ul></div>
+                            <div><h3>Ferramentas</h3>
+                                <ul role="list"><li>VS Code</li><li>Linux / Terminal</li><li>Figma</li></ul></div>
+                        </div>
+                        <p class="eyebrow eyebrow--plain interests-label">ÁREAS DE INTERESSE</p>
+                        <ul class="tags tags--dark" role="list">
+                            <li>Inteligência Artificial</li>
+                            <li>Desenvolvimento Web</li>
+                            <li>Cibersegurança</li>
+                            <li>Ciência de Dados</li>
+                            <li>UX e Design</li>
+                            <li>Open Source</li>
                         </ul>
-                        <p>As telas nasceram no Figma e eu levei o design para o front-end no <strong>Kodiak</strong>,
-                            a plataforma da BBTS. As regras ficam no servidor e as telas mostram só o que a API devolve,
-                            então a solução escala para novos serviços por configuração. Enquanto o app tomava forma,
-                            testávamos o fluxo e corrigíamos hierarquia e usabilidade direto no código.</p>
-                        <p class="project-team"><strong>Time:</strong> Noely Seabra, Giovani Souza e Sophia Canuto</p>
                     </div>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Kodiak (BBTS)</span>
-                        <span class="tech-tag">Figma</span>
-                        <span class="tech-tag">Front-end orientado a API</span>
-                        <span class="tech-tag">GovTech</span>
-                        <span class="tech-tag">Saúde digital</span>
-                        <span class="tech-tag">UX</span>
-                        <span class="tech-tag">LGPD</span>
-                    </div>
-                </div>
-                <div class="featured-gallery">
-                    <figure>
-                        <img src="img/brotolab-premiacao-1400.jpg"
-                            srcset="img/brotolab-premiacao-700.jpg 700w, img/brotolab-premiacao-1400.jpg 1400w"
-                            sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="933" loading="lazy"
-                            alt="Time do BROTOLAB no palco do HACKA/TS 2026 com os troféus e as malas BBTS da premiação" />
-                        <figcaption>Premiação no palco do HACKA/TS 2026</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="img/brotolab-time-1400.jpg"
-                            srcset="img/brotolab-time-700.jpg 700w, img/brotolab-time-1400.jpg 1400w"
-                            sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="933" loading="lazy"
-                            alt="Time do BROTOLAB programando nos notebooks durante as 24 horas no Porto Digital" />
-                        <figcaption>Mão na massa durante as 24h no Porto Digital</figcaption>
-                    </figure>
-                </div>
-            </article>
-
-            <!-- PROJETO 2 — Portal de Notícias Jornal do Commercio -->
-            <article class="project-card reveal reveal-delay-1">
-                <span class="project-number">#002</span>
-                <h3>Portal de Notícias — Jornal do Commercio</h3>
-                <img src="jornal-commercio.jpg" alt="Mockup da home logada do portal do Jornal do Commercio" class="project-thumb" loading="lazy" />
-                <p class="project-desc">
-                    O portal perdia engajamento por jornadas longas e uma interface pouco atrativa. Criamos
-                    recomendações por tags e perfis customizáveis, comunidades de discussão e quizzes gamificados,
-                    com autenticação robusta e um dashboard administrativo de crescimento e engajamento.
-                </p>
-                <div class="tech-stack">
-                    <span class="tech-tag">DJANGO</span>
-                    <span class="tech-tag">PYTHON</span>
-                    <span class="tech-tag">HTML</span>
-                    <span class="tech-tag">CSS</span>
-                    <span class="tech-tag">Git</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://github.com/EduardaSouzaOL/Projetos2_JC_REC.O" target="_blank" rel="noopener"
-                        class="project-link">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55l-.01-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17a10.92 10.92 0 012.87-.39c.97 0 1.95.13 2.87.39 2.18-1.48 3.15-1.17 3.15-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.07.78 2.15l-.01 3.19c0 .31.21.66.79.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z" />
-                        </svg>
-                        GitHub
-                    </a>
-                    <a href="https://drive.google.com/drive/folders/17x1MgEiD_d4uVYz0oPHWfYrt5y_ddRrg" target="_blank"
-                        rel="noopener" class="project-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
-                        </svg>
-                        Site do projeto
-                    </a>
-                </div>
-            </article>
-            <!-- PROJETO 3 -->
-            <article class="project-card reveal reveal-delay-2">
-                <span class="project-number">#003</span>
-                <h3>MesoShell</h3>
-                <p class="project-desc">
-                    Um sistema de interface de linha de comando robusto focado em gerenciamento de processos e fluxos de
-                    dados em baixo nível
-                </p>
-                <div class="tech-stack">
-                    <span class="tech-tag">C</span>
-                    <span class="tech-tag">Gestão de Processos</span>
-                    <span class="tech-tag">Manipulação de I/O</span>
-                    <span class="tech-tag">Comunicação</span>
-                    <span class="tech-tag">Linux</span>
-                    <span class="tech-tag">Git</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://github.com/EduardaSouzaOL/mini-shell.git" target="_blank" rel="noopener"
-                        class="project-link">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55l-.01-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17a10.92 10.92 0 012.87-.39c.97 0 1.95.13 2.87.39 2.18-1.48 3.15-1.17 3.15-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.07.78 2.15l-.01 3.19c0 .31.21.66.79.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z" />
-                        </svg>
-                        GitHub
-                    </a>
-                </div>
-            </article>
-
-            <!-- PROJETO 4 -->
-            <article class="project-card reveal reveal-delay-3">
-                <span class="project-number">#004</span>
-                <h3>Produto Tensorial - Implementação em C</h3>
-                <p class="project-desc">
-                    Programa em C capaz de processar e calcular o Produto Tensorial de múltiplas matrizes passadas por
-                    arquivos de texto.
-                    O projeto destaca a manipulação avançada de ponteiros e o gerenciamento eficiente de alocação
-                    dinâmica de memória frente ao crescimento exponencial de dados,
-                    com garantia de zero vazamentos (memory leaks) atestada pela ferramenta Valgrind
-                </p>
-                <div class="tech-stack">
-                    <span class="tech-tag">C</span>
-                    <span class="tech-tag">Estruturas de Dados</span>
-                    <span class="tech-tag">Gerenciamento de Memória</span>
-                    <span class="tech-tag">OpenMP</span>
-                    <span class="tech-tag">Serial</span>
-                    <span class="tech-tag">Threads</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://github.com/EduardaSouzaOL/Produto-Tensorialv2" target="_blank" rel="noopener"
-                        class="project-link">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55l-.01-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17a10.92 10.92 0 012.87-.39c.97 0 1.95.13 2.87.39 2.18-1.48 3.15-1.17 3.15-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.07.78 2.15l-.01 3.19c0 .31.21.66.79.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z" />
-                        </svg>
-                        GitHub
-                    </a>
-                </div>
-            </article>
-
-            <!-- PROJETO 5 - ✏️ continue adicionando projetos reais 
-            <article class="project-card reveal reveal-delay-3">
-                <span class="project-number">#005</span>
-                <h3>Quarto Projeto</h3>
-                <p class="project-desc">
-                    Continue adicionando projetos conforme sua trajetória avança. Não precisa ser complexo — demonstre
-                    raciocínio e curiosidade.
-                </p>
-                <div class="tech-stack">
-                    <span class="tech-tag">JavaScript</span>
-                    <span class="tech-tag">HTML</span>
-                    <span class="tech-tag">CSS</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://github.com/SEU_USUARIO/REPO" target="_blank" rel="noopener" class="project-link">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55l-.01-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17a10.92 10.92 0 012.87-.39c.97 0 1.95.13 2.87.39 2.18-1.48 3.15-1.17 3.15-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.07.78 2.15l-.01 3.19c0 .31.21.66.79.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z" />
-                        </svg>
-                        GitHub
-                    </a>
-                    <a href="#" class="project-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
-                        </svg>
-                        Demo
-                    </a>
-                </div>
-            </article>
-
-        </div>
-        -->
-    </section>
-
-    <!-- SOBRE -->
-    <section id="sobre" aria-label="Sobre mim">
-        <div class="section-header reveal">
-            <h2>Sobre</h2>
-            <div class="section-line"></div>
-        </div>
-        <div class="about-grid">
-
-            <!-- Sidebar: foto + infos rápidas -->
-            <aside class="about-sidebar reveal">
-                <div class="avatar-wrap">
-                    <div class="avatar">
-                        <div class="avatar-placeholder">
-
-
-                            <img src="foto-Recnplay.jpeg" alt="Seu Nome"
-                                style="width:100%;height:100%;object-fit:cover;">
-
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
-                                <circle cx="12" cy="7" r="4" />
-                            </svg>
-                            <p>Sua foto aqui</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-sidebar-info">
-                    <!--dados reais -->
-                    <div class="info-row"><span class="label">Cidade</span><span>Recife, PE</span></div>
-                    <div class="info-row"><span class="label">Faculdade</span><span>CESAR School</span></div>
-                    <div class="info-row"><span class="label">Período</span><span>3° Período</span></div>
-                    <div class="info-row"><span class="label">Email</span><span>meso@cesar.school</span></div>
-                </div>
-            </aside>
-
-            <!-- Corpo da seção Sobre -->
-            <div class="about-body">
-
-                <div class="reveal">
-                    <p class="label" style="margin-bottom:.75rem;">Quem sou</p>
-                    
-                    <p>
-                        Olá! Sou <strong>Maria Eduarda Souza de Oliveira</strong>.
-                    </p>
-
-                    <p>
-                        Acredito que a tecnologia só atinge seu verdadeiro potencial quando é compreendida e construída
-                        em conjunto. Sou estudante de Ciência da Computação na CESAR School, em constante construção
-                        prática do que aprendo, transformando teoria em soluções reais, colaborativas e orientadas a
-                        impacto.
-                    </p>
-
-                    <p>
-                        Atuo no CESAR School, onde vivencio ambientes ágeis e multidisciplinares, desenvolvendo não só
-                        software, mas também visão de produto e trabalho em equipe.
-                    </p>
-
-                    <p>
-                        Como monitora de <strong>Introdução à Computação e Robótica</strong> e palestrante no
-                        <strong>RecnPlay</strong>, desenvolvi um diferencial que levo para tudo que faço: a capacidade
-                        de traduzir complexidade técnica em algo claro, acessível e útil. Acredito que tecnologia só
-                        gera valor quando é compreendida e compartilhada.
-                    </p>
-
-                    <p>
-                        Tenho experiência com <strong>desenvolvimento de software</strong>, <strong>Git/GitHub</strong>
-                        e <strong>robótica</strong>, sempre guiada por curiosidade, autonomia e responsabilidade com o
-                        que entrego.
-                    </p>
-
-                    <p>
-                        Busco crescer em ambientes que valorizem <strong>inovação</strong>, <strong>aprendizado
-                            contínuo</strong> e <strong>colaboração genuína</strong>.
-                    </p>
-
-                    <p>
-                        Meu objetivo é evoluir como desenvolvedora que não apenas constrói soluções, mas também conecta
-                        pessoas ao conhecimento que as torna possíveis.
-                    </p>
-                    <br>
-                    <p>Acredito que tecnologia é uma ferramenta poderosa para <strong>impactar vidas</strong>,
-                        e quero fazer parte disso. Ainda estou no início da jornada, mas aprendo rápido
-                        e me dedico de verdade a cada projeto que abraço.</p>
-                </div>
-
-                <div class="reveal reveal-delay-1">
-                    <p class="label" style="margin-bottom:1rem;">Trajetória</p>
-                    <div class="timeline">
-                        <!-- ✏️ Ajuste datas e descrições -->
-                        <div class="timeline-item">
-                            <span class="timeline-year">2025</span>
-                            <div class="timeline-content">
-                                <h4>Ingresso na faculdade</h4>
-                                <p>Comecei o curso de Ciência da Computação e dei os primeiros passos com lógica de
-                                    programação, cálculo e algoritmos.</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <span class="timeline-year">2025</span>
-                            <div class="timeline-content">
-                                <h4>Reconhecimento Acadêmico</h4>
-                                <p>Monitora de Introdução à Computação e Robótica na CESAR School
-                                    a convite do docente Erick Simões</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <span class="timeline-year">2025</span>
-                            <div class="timeline-content">
-                                <h4>Aprofundamento técnico</h4>
-                                <p>Mergulhei em no conhecimento de desenvolvimento web e estruturas de dados
-                                     com a framework Django e Python - Cliente Jornal do Commercio e o Delivery Sushi Em Casa</p>
-                            </div>
-                            </div>
-                            <div class="timeline-item">
-                                <span class="timeline-year">2025</span>
-                                <div class="timeline-content">
-                                    <h4>Aprofundamento técnico</h4>
-                                    <p>Mergulhei em programação interativa com a linguagem C - Desenvolvimento de um Jogo com a biblioteca Raylib</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <span class="timeline-year">2025</span>
-                                <div class="timeline-content">
-                                    <h4>Reconhecimento Acadêmico</h4>
-                                    <p>Participação no Rec`N`Play - Prática de Desenvolvimento de Jogos</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <span class="timeline-year">2026</span>
-                                <div class="timeline-content">
-                                    <h4>Reconhecimento Profissional</h4>
-                                    <p>Aprovada pelo processo seletivo da FORJA para desenvolvimento com Unity</p>
-                                </div>
-                            </div>
-                                <div class="timeline-item">
-                                <span class="timeline-year">2026</span>
-                                <div class="timeline-content">
-                                    <h4>Aprofundamento técnico</h4>
-                                    <p>Projeto em desenvolvimento com Java e React</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <span class="timeline-year">2026</span>
-                                <div class="timeline-content">
-                                    <h4>Reconhecimento em Hackathon</h4>
-                                    <p>HACKA/TS 2026 com o BROTOLAB: 1º lugar no Desafio 1 (Conecta Recife), maior nota
-                                        geral do evento e uma das 4 pessoas destaque</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="reveal reveal-delay-2">
-                        <p class="label" style="margin-bottom:1rem;">Habilidades técnicas</p>
-                        <div class="skills-grid">
-                            <!-- ✏️ Suas tecnologias reais -->
-                            <div class="skill-group">
-                                <h4>Linguagens</h4>
-                                <ul>
-                                    <li>Python</li>
-                                    <li>Java</li>
-                                    <li>C / C++</li>
-                                    <li>JavaScript</li>
-                                    <li>C#</li>
-                                </ul>
-                            </div>
-                            <div class="skill-group">
-                                <h4>Web</h4>
-                                <ul>
-                                    <li>HTML5 &amp; CSS3</li>
-                                    <li>JavaScript básico</li>
-                                    <li>Git &amp; GitHub</li>
-                                    <li>Unity</li>
-                                </ul>
-                            </div>
-                            <div class="skill-group">
-                                <h4>Conceitos</h4>
-                                <ul>
-                                    <li>Algoritmos</li>
-                                    <li>Estruturas de Dados</li>
-                                    <li>POO</li>
-                                    <li>Banco de Dados</li>
-                                </ul>
-                            </div>
-                            <div class="skill-group">
-                                <h4>Ferramentas</h4>
-                                <ul>
-                                    <li>VS Code</li>
-                                    <li>Linux / Terminal</li>
-                                    <li>GitHub</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="reveal reveal-delay-3">
-                        <p class="label" style="margin-bottom:1rem;">Áreas de interesse</p>
-                        <!--  Seus interesses reais -->
-                        <div class="interests">
-                            <span class="interest-tag">Inteligência Artificial</span>
-                            <span class="interest-tag">Desenvolvimento Web</span>
-                            <span class="interest-tag">Cybersegurança</span>
-                            <span class="interest-tag">Segurança Digital</span>
-                            <span class="interest-tag">Ciência de Dados</span>
-                            <span class="interest-tag">UX &amp; Design</span>
-                            <span class="interest-tag">Open Source</span>
-                        </div>
-                    </div>
-
                 </div>
             </div>
-    </section>
+        </section>
 
-    <!-- CONTATO -->
-    <section id="contato" aria-label="Contato">
-        <div class="section-header reveal">
-            <h2>Contato</h2>
-            <div class="section-line"></div>
-        </div>
-        <div class="contact-grid">
+        <!-- CONTATO -->
+        <section id="contato" class="section section--pattern section--divided contact" aria-labelledby="contato-titulo">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="reveal">
+                        <p class="eyebrow">03 / CONTATO</p>
+                        <h2 id="contato-titulo" class="section-title">Vamos conversar?</h2>
+                        <p class="muted">Para falar sobre projetos, estudos, oportunidades de estágio ou ideias em tecnologia.</p>
 
-            <!-- Canais diretos -->
-            <div class="contact-intro reveal">
-                <h3>Vamos nos <em style="font-style:italic;color:var(--accent)">conectar?</em></h3>
-                <p>
-                    Estou sempre aberta a conversas sobre tecnologia, oportunidades de estágio,
-                    projetos colaborativos ou simplesmente trocar ideias. Manda uma mensagem!
-                </p>
-                <div class="contact-channels">
-                    
-                    <a href="mailto:cc.mariaeduardasouza@gmail.com" class="channel-link">
-                        <div class="channel-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                                <polyline points="22,6 12,13 2,6" />
-                            </svg>
-                        </div>
-                        <div class="channel-info">
-                            <span class="label">Email</span>
-                            <strong>cc.mariaeduardasouza@gmail.com</strong>
-                        </div>
-                        <span class="channel-arrow">→</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/eduardasouzaol" target="_blank" rel="noopener"
-                        class="channel-link">
-                        <div class="channel-icon">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
-                                <circle cx="4" cy="4" r="2" />
-                            </svg>
-                        </div>
-                        <div class="channel-info">
-                            <span class="label">LinkedIn</span>
-                            <strong>linkedin.com/in/eduardasouzaol</strong>
-                        </div>
-                        <span class="channel-arrow">→</span>
-                    </a>
-                    <a href="https://github.com/EduardaSouzaOL" target="_blank" rel="noopener" class="channel-link">
-                        <div class="channel-icon">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55l-.01-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17a10.92 10.92 0 012.87-.39c.97 0 1.95.13 2.87.39 2.18-1.48 3.15-1.17 3.15-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.07.78 2.15l-.01 3.19c0 .31.21.66.79.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z" />
-                            </svg>
-                        </div>
-                        <div class="channel-info">
-                            <span class="label">GitHub</span>
-                            <strong>github.com/EduardaSouzaOL</strong>
-                        </div>
-                        <span class="channel-arrow">→</span>
-                    </a>
+                        <form class="contact-form" id="contactForm" action="https://formspree.io/f/maqpzqpk" method="POST" novalidate>
+                            <div class="field">
+                                <label for="name">Nome</label>
+                                <input type="text" id="name" name="name" autocomplete="name" required />
+                            </div>
+                            <div class="field">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" autocomplete="email" required />
+                            </div>
+                            <div class="field">
+                                <label for="message">Mensagem</label>
+                                <textarea id="message" name="message" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary" id="submitBtn">Enviar mensagem</button>
+                            <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+                        </form>
+                    </div>
+
+                    <ul class="channels reveal" role="list">
+                        <li><a href="https://github.com/EduardaSouzaOL" target="_blank" rel="noopener">
+                                <span class="channel-name">GitHub</span><span class="channel-value channel-value--accent">@EduardaSouzaOL ↗</span></a></li>
+                        <li><a href="https://www.linkedin.com/in/eduardasouzaol" target="_blank" rel="noopener">
+                                <span class="channel-name">LinkedIn</span><span class="channel-value">in/eduardasouzaol ↗</span></a></li>
+                        <li><a href="mailto:cc.mariaeduardasouza@gmail.com">
+                                <span class="channel-name">E-mail</span><span class="channel-value">cc.mariaeduardasouza@gmail.com</span></a></li>
+                    </ul>
                 </div>
+
+                <footer class="site-footer">
+                    <span class="brand brand--small">Eduarda Souza</span>
+                    <span class="caption">PORTFÓLIO PESSOAL</span>
+                </footer>
             </div>
+        </section>
+    </main>
 
-
-            <div class="reveal reveal-delay-2">
-                <p class="label" style="margin-bottom:1.25rem;">Ou deixe uma mensagem</p>
-
-                <form class="contact-form" id="contactForm" action="https://formspree.io/f/maqpzqpk" method="POST"
-                    novalidate>
-                    <div class="form-group">
-                        <label for="name">Seu nome</label>
-                        <input type="text" id="name" name="name" placeholder="Maria Silva" required
-                            autocomplete="name" />
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Seu email</label>
-                        <input type="email" id="email" name="email" placeholder="maria@email.com" required
-                            autocomplete="email" />
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Mensagem</label>
-                        <textarea id="message" name="message" placeholder="Olá! Quero conversar sobre..."
-                            required></textarea>
-                    </div>
-                    <div class="form-feedback" id="formFeedback" aria-live="polite"></div>
-                    <button type="submit" class="btn btn-primary form-submit" id="submitBtn">
-                        Enviar mensagem
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" width="14"
-                            height="14">
-                            <path
-                                d="M2.87 2.298a.75.75 0 00-.812 1.22l3.65 2.44L2 9.75a.75.75 0 00.63 1.37l13.25-5.5a.75.75 0 000-1.37L2.87 2.298z" />
-                        </svg>
-                    </button>
-                </form>
-            </div>
-
+    <!-- POP-UPS DOS PROJETOS -->
+    <dialog class="modal" id="modal-brotolab" aria-labelledby="modal-brotolab-titulo">
+        <div class="modal-head">
+            <p class="modal-kicker">01 / HACKATHON</p>
+            <button type="button" class="btn btn--dark btn--close" data-close>Fechar ×</button>
         </div>
-    </section>
+        <h2 class="modal-title" id="modal-brotolab-titulo">BROTOLAB</h2>
+        <p class="modal-sub">HACKA/TS 2026 · 24h no Porto Digital, durante o REC'n'Play · BBTS, Stefanini e Porto Digital</p>
+        <div class="modal-gallery">
+            <figure>
+                <img src="img/brotolab-premiacao-700.jpg" width="700" height="467" loading="lazy"
+                    alt="Time do BROTOLAB no palco do HACKA/TS 2026 com os troféus e as malas BBTS da premiação" />
+                <figcaption>Premiação no palco</figcaption>
+            </figure>
+            <figure>
+                <img src="img/brotolab-time-700.jpg" width="700" height="467" loading="lazy"
+                    alt="Time do BROTOLAB programando nos notebooks durante as 24 horas no Porto Digital" />
+                <figcaption>Mão na massa durante as 24h</figcaption>
+            </figure>
+        </div>
+        <div class="modal-info">
+            <div>
+                <h3>Resultado</h3>
+                <p>1º lugar no Desafio 1, maior nota geral do HACKA/TS 2026 e uma das 4 pessoas destaque.</p>
+            </div>
+            <div>
+                <h3>O problema</h3>
+                <p>O Conecta Recife reúne mais de 800 serviços numa vitrine igual para todo mundo, e saúde é o que mais
+                    leva o cidadão ao app. Partimos de duas personas: a Mariana, mãe com pouco tempo, e o Seu Antônio, 70
+                    anos, que precisa de acompanhamento e não sabe o nome do serviço. Os dois querem marcar uma consulta,
+                    e hoje cada um se perde sozinho no menu.</p>
+            </div>
+            <div>
+                <h3>Como funciona</h3>
+                <ul>
+                    <li>Home em blocos, com o essencial primeiro e o motivo de cada item ("Por que vejo isso?").</li>
+                    <li>Caminhos diferentes para a mesma necessidade, conforme o momento de vida.</li>
+                    <li>Consentimento específico para dados de saúde (LGPD), sem inferir nada do comportamento.</li>
+                    <li>Acompanhamento do pedido por etapas, do agendamento à avaliação.</li>
+                    <li>Funciona até para quem ainda não tem histórico.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Minha parte</h3>
+                <p>As telas nasceram no Figma e eu levei o design para o front-end no <strong>Kodiak</strong>, a
+                    plataforma da BBTS. As regras ficam no servidor e as telas mostram só o que a API devolve. Enquanto o
+                    app tomava forma, testávamos o fluxo e corrigíamos hierarquia e usabilidade direto no código.</p>
+            </div>
+            <div>
+                <h3>Time</h3>
+                <p>Noely Seabra, Giovani Souza e Sophia Canuto.</p>
+            </div>
+            <ul class="tags" role="list">
+                <li>Kodiak (BBTS)</li><li>Figma</li><li>Front-end orientado a API</li><li>GovTech</li><li>Saúde digital</li><li>UX</li><li>LGPD</li>
+            </ul>
+        </div>
+    </dialog>
 
-    <!-- RODAPÉ -->
-    <footer>
-        <p>© 2026 <strong>Maria Eduarda Souza de Oliveira</strong> · Feito com curiosidade e muito café.</p>
-        <p style="opacity:.5">Ciência da Computação · 3° Período</p>
-    </footer>
+    <dialog class="modal" id="modal-jc" aria-labelledby="modal-jc-titulo">
+        <div class="modal-head">
+            <p class="modal-kicker">02 / WEB · DJANGO</p>
+            <button type="button" class="btn btn--dark btn--close" data-close>Fechar ×</button>
+        </div>
+        <h2 class="modal-title" id="modal-jc-titulo">Portal Jornal do Commercio</h2>
+        <p class="modal-sub">Projeto acadêmico com cliente real</p>
+        <div class="modal-visual modal-visual--photo">
+            <img src="jornal-commercio.jpg" loading="lazy" alt="Mockup da home logada do portal do Jornal do Commercio" />
+        </div>
+        <div class="modal-info">
+            <div>
+                <h3>O problema</h3>
+                <p>O portal enfrentava uma queda no engajamento: os leitores passavam menos tempo consumindo notícias e
+                    voltavam com menos frequência. O diagnóstico apontou jornadas longas demais e uma interface pouco
+                    atrativa como as principais barreiras entre o leitor e o conteúdo.</p>
+            </div>
+            <div>
+                <h3>A solução</h3>
+                <ul>
+                    <li><strong>Personalização:</strong> recomendações por tags e perfis customizáveis entregam o conteúdo que importa para cada leitor.</li>
+                    <li><strong>Comunidade:</strong> grupos de discussão e quizzes gamificados para sair da leitura passiva.</li>
+                    <li><strong>Segurança e dados:</strong> autenticação robusta e um dashboard administrativo de crescimento e engajamento.</li>
+                </ul>
+            </div>
+            <ul class="tags" role="list"><li>Django</li><li>Python</li><li>HTML</li><li>CSS</li><li>Git</li></ul>
+            <div class="modal-links">
+                <a href="https://github.com/EduardaSouzaOL/Projetos2_JC_REC.O" target="_blank" rel="noopener" class="btn btn--dark">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+                <a href="https://drive.google.com/drive/folders/17x1MgEiD_d4uVYz0oPHWfYrt5y_ddRrg" target="_blank" rel="noopener" class="btn btn--outline-dark">Site do projeto ↗</a>
+            </div>
+        </div>
+    </dialog>
 
-    <!-- Script externo — sempre no final do <body> -->
+    <dialog class="modal" id="modal-mesoshell" aria-labelledby="modal-mesoshell-titulo">
+        <div class="modal-head">
+            <p class="modal-kicker">03 / SISTEMAS · C</p>
+            <button type="button" class="btn btn--dark btn--close" data-close>Fechar ×</button>
+        </div>
+        <h2 class="modal-title" id="modal-mesoshell-titulo">MesoShell</h2>
+        <p class="modal-sub">Shell em C</p>
+        <div class="modal-visual">
+            <img src="img/identidade/sinal-digital.svg" width="428" height="214" alt="" />
+        </div>
+        <div class="modal-info">
+            <div>
+                <h3>O projeto</h3>
+                <p>Um sistema de interface de linha de comando robusto, focado em gerenciamento de processos e fluxos de
+                    dados em baixo nível.</p>
+            </div>
+            <div>
+                <h3>O que envolve</h3>
+                <p>Gestão de processos, manipulação de entrada e saída e comunicação entre processos no Linux.</p>
+            </div>
+            <ul class="tags" role="list"><li>C</li><li>Gestão de processos</li><li>Manipulação de I/O</li><li>Comunicação</li><li>Linux</li><li>Git</li></ul>
+            <div class="modal-links">
+                <a href="https://github.com/EduardaSouzaOL/mini-shell" target="_blank" rel="noopener" class="btn btn--dark">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="modal" id="modal-tensorial" aria-labelledby="modal-tensorial-titulo">
+        <div class="modal-head">
+            <p class="modal-kicker">04 / ESTRUTURAS DE DADOS · C</p>
+            <button type="button" class="btn btn--dark btn--close" data-close>Fechar ×</button>
+        </div>
+        <h2 class="modal-title" id="modal-tensorial-titulo">Produto Tensorial</h2>
+        <p class="modal-sub">Implementação em C</p>
+        <div class="modal-visual">
+            <img src="img/identidade/rede-de-nos.svg" width="550" height="275" alt="" />
+        </div>
+        <div class="modal-info">
+            <div>
+                <h3>O projeto</h3>
+                <p>Programa em C capaz de processar e calcular o produto tensorial de múltiplas matrizes passadas por
+                    arquivos de texto.</p>
+            </div>
+            <div>
+                <h3>O desafio</h3>
+                <p>Os dados crescem de forma exponencial a cada matriz. O projeto destaca a manipulação de ponteiros e o
+                    gerenciamento eficiente de memória dinâmica, com zero vazamentos atestado pelo Valgrind.</p>
+            </div>
+            <ul class="tags" role="list"><li>C</li><li>Estruturas de dados</li><li>Gerenciamento de memória</li><li>OpenMP</li><li>Serial</li><li>Threads</li></ul>
+            <div class="modal-links">
+                <a href="https://github.com/EduardaSouzaOL/Produto-Tensorialv2" target="_blank" rel="noopener" class="btn btn--dark">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+    </dialog>
+
     <script src="script.js"></script>
-
 </body>
 
 </html>

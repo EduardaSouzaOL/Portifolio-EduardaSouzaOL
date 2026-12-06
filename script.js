@@ -1,151 +1,132 @@
 /* ============================================================
-   CURSOR PERSONALIZADO
+   Marca que o JS está ativo (as animações de entrada só
+   escondem conteúdo quando o script roda)
 ============================================================ */
-const cursor = document.getElementById('cursor');
-
-document.addEventListener('mousemove', e => {
-  cursor.style.left = e.clientX + 'px';
-  cursor.style.top  = e.clientY + 'px';
-});
-
-// Cresce ao passar sobre elementos clicáveis
-const interactives = document.querySelectorAll('a, button, input, textarea, .project-card, .interest-tag');
-interactives.forEach(el => {
-  el.addEventListener('mouseenter', () => cursor.classList.add('grow'));
-  el.addEventListener('mouseleave', () => cursor.classList.remove('grow'));
-});
+document.documentElement.classList.add('js');
 
 /* ============================================================
-   NAVBAR — shrink no scroll + link ativo
+   NAVEGAÇÃO — destaca o link da seção visível
 ============================================================ */
-const navbar   = document.getElementById('navbar');
-const sections = document.querySelectorAll('section[id]');
+const sections = document.querySelectorAll('main section[id]');
 const navLinks = document.querySelectorAll('.nav-links a');
 
-const onScroll = () => {
-  // Encolhe a navbar ao rolar
-  navbar.classList.toggle('scrolled', window.scrollY > 60);
-
-  // Marca o link ativo conforme a seção visível
+const markActive = () => {
   let current = '';
   sections.forEach(sec => {
     if (window.scrollY >= sec.offsetTop - 120) current = sec.id;
   });
   navLinks.forEach(link => {
-    link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+    const active = link.getAttribute('href') === '#' + current;
+    link.classList.toggle('active', active);
+    if (active) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
   });
 };
-
-window.addEventListener('scroll', onScroll, { passive: true });
+window.addEventListener('scroll', markActive, { passive: true });
+markActive();
 
 /* ============================================================
-   MENU MOBILE
+   ANIMAÇÕES DE ENTRADA
 ============================================================ */
-const hamburger  = document.getElementById('hamburger');
-const mobileMenu = document.getElementById('mobileMenu');
-const overlay    = document.getElementById('overlay');
+const reveals = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  reveals.forEach(el => observer.observe(el));
+} else {
+  reveals.forEach(el => el.classList.add('visible'));
+}
 
-const toggleMenu = (state) => {
-  // Se state não for passado, inverte o estado atual (hidden → aberto, sem hidden → fechado)
-  const open = state ?? mobileMenu.hasAttribute('hidden');
-  // hidden controla visibilidade e remove o elemento da árvore de acessibilidade quando fechado
-  if (open) {
-    mobileMenu.removeAttribute('hidden');
-  } else {
-    mobileMenu.setAttribute('hidden', '');
-  }
-  overlay.classList.toggle('show', open);
-  hamburger.classList.toggle('open', open);
-  // aria-expanded informa leitores de tela se o menu está aberto
-  hamburger.setAttribute('aria-expanded', String(open));
-  // Atualiza o label do botão conforme estado
-  hamburger.setAttribute('aria-label', open ? 'Fechar menu de navegação' : 'Abrir menu de navegação');
-  document.body.style.overflow = open ? 'hidden' : '';
-  // Ao abrir, move o foco para o primeiro link do menu
-  if (open) {
-    const firstLink = mobileMenu.querySelector('a');
-    if (firstLink) firstLink.focus();
-  }
-};
+/* ============================================================
+   POP-UPS DOS PROJETOS (<dialog> nativo: prende o foco,
+   fecha com Esc e devolve o foco ao botão que abriu)
+============================================================ */
+let opener = null;
 
-hamburger.addEventListener('click', () => toggleMenu());
-overlay.addEventListener('click',   () => toggleMenu(false));
+document.querySelectorAll('[data-open]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const dialog = document.getElementById(btn.dataset.open);
+    if (!dialog) return;
+    opener = btn;
+    dialog.showModal();
+    document.body.classList.add('modal-open');
+  });
+});
 
-document.querySelectorAll('.mobile-link').forEach(link => {
-  link.addEventListener('click', () => toggleMenu(false));
+document.querySelectorAll('dialog.modal').forEach(dialog => {
+  dialog.querySelectorAll('[data-close]').forEach(btn =>
+    btn.addEventListener('click', () => dialog.close())
+  );
+  // Clique fora do conteúdo (no fundo escuro) fecha o pop-up
+  dialog.addEventListener('click', e => {
+    if (e.target === dialog) {
+      const r = dialog.getBoundingClientRect();
+      const inside = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+      if (!inside) dialog.close();
+    }
+  });
+  dialog.addEventListener('close', () => {
+    document.body.classList.remove('modal-open');
+    if (opener) opener.focus();
+  });
 });
 
 /* ============================================================
-   ANIMAÇÕES DE ENTRADA (Intersection Observer)
+   FORMULÁRIO DE CONTATO (Formspree)
 ============================================================ */
-const reveals = document.querySelectorAll('.reveal');
-
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      observer.unobserve(entry.target); // anima só uma vez
-    }
-  });
-}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-
-reveals.forEach(el => observer.observe(el));
-
-
 const form      = document.getElementById('contactForm');
 const feedback  = document.getElementById('formFeedback');
 const submitBtn = document.getElementById('submitBtn');
 
-form.addEventListener('submit', async (e) => {
-  e.preventDefault();
-
-  // --- Validação simples ---
-  const name    = form.name.value.trim();
-  const email   = form.email.value.trim();
-  const message = form.message.value.trim();
-
-  if (!name || !email || !message) {
-    showFeedback('Por favor, preencha todos os campos.', 'error');
-    return;
-  }
-
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    showFeedback('Informe um email válido.', 'error');
-    return;
-  }
-
-  // --- Envio ---
-  submitBtn.textContent = 'Enviando...';
-  submitBtn.disabled = true;
-
-  try {
-    const res = await fetch(form.action, {
-      method: 'POST',
-      headers: { 'Accept': 'application/json' },
-      body: new FormData(form)
-    });
-
-    if (res.ok) {
-      showFeedback('Mensagem enviada com sucesso! ✓', 'success');
-      form.reset();
-    } else {
-      throw new Error('Resposta inesperada do servidor.');
-    }
-  } catch {
-    // Se ainda não houver backend configurado, orienta o usuário
-    showFeedback('Configure o Formspree ou EmailJS para ativar o envio.', 'error');
-  } finally {
-    submitBtn.textContent = 'Enviar mensagem';
-    submitBtn.disabled = false;
-  }
-});
-
-/** Exibe mensagem de feedback e some após 5 s */
-function showFeedback(msg, type) {
+const showFeedback = (msg, type) => {
   feedback.textContent = msg;
   feedback.className = 'form-feedback ' + type;
-  setTimeout(() => {
-    feedback.textContent = '';
-    feedback.className = 'form-feedback';
-  }, 5000);
+};
+
+if (form) {
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+
+    const fields = ['name', 'email', 'message'].map(n => form.elements[n]);
+    fields.forEach(f => f.removeAttribute('aria-invalid'));
+
+    const empty = fields.find(f => !f.value.trim());
+    if (empty) {
+      empty.setAttribute('aria-invalid', 'true');
+      empty.focus();
+      showFeedback('Preencha todos os campos.', 'error');
+      return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.elements.email.value.trim())) {
+      form.elements.email.setAttribute('aria-invalid', 'true');
+      form.elements.email.focus();
+      showFeedback('Informe um e-mail válido.', 'error');
+      return;
+    }
+
+    submitBtn.textContent = 'Enviando...';
+    submitBtn.disabled = true;
+
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(form)
+      });
+      if (!res.ok) throw new Error('Resposta inesperada do servidor.');
+      showFeedback('Mensagem enviada. Obrigada!', 'success');
+      form.reset();
+    } catch {
+      showFeedback('Não foi possível enviar agora. Tente pelo e-mail ao lado.', 'error');
+    } finally {
+      submitBtn.textContent = 'Enviar mensagem';
+      submitBtn.disabled = false;
+    }
+  });
 }

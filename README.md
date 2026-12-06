@@ -12,8 +12,9 @@ Site estático de portfólio com design moderno e responsivo, contendo seções 
 
 ## ✨ Funcionalidades
 
-- **Cursor personalizado** animado
-- **Navegação responsiva** com menu hambúrguer para mobile
+- **Identidade visual própria** (Figma): preto, branco quente, laranja, azul e vermelho, com a estampa tecnológica de fundo
+- **Pop-ups "Saiba mais"** com os detalhes de cada projeto
+- **Navegação responsiva**
 - **Seção Hero** com chamadas para ação
 - **Grid de projetos** com destaque para o projeto principal
 - **Linha do tempo** com trajetória acadêmica e profissional
@@ -40,7 +41,7 @@ Site estático de portfólio com design moderno e responsivo, contendo seções 
 - **HTML5** — estrutura semântica
 - **CSS3** — estilização, animações e responsividade
 - **JavaScript** — interatividade e animações de scroll
-- **Google Fonts** — DM Serif Display, DM Mono, DM Sans
+- **Google Fonts** — Inter, IBM Plex Mono e Boldonse
 - **Formspree** — envio do formulário de contato
 
 ---
@@ -53,6 +54,7 @@ portfolio/
 ├── style.css           # Estilos e layout
 ├── script.js           # Interatividade e animações
 ├── img/                 # Fotos do BROTOLAB (HACKA/TS 2026)
+│   └── identidade/      # Grafismos da identidade visual (SVG)
 ├── jornal-commercio.jpg  # Imagem do projeto Jornal do Commercio
 └── foto-Recnplay.jpeg  # Foto pessoal
 ```
