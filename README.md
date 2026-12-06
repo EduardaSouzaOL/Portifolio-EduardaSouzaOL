@@ -30,7 +30,7 @@ Site estático de portfólio com design moderno e responsivo, contendo seções 
 | # | Projeto | Tecnologias |
 |---|---------|-------------|
 | 001 | BROTOLAB — HACKA/TS 2026 (1º lugar, Desafio 1) | Kodiak (BBTS), Figma, front-end orientado a API |
-| 002 | Medbooker (CESAR) | Desenvolvimento full stack, saúde digital |
+| 002 | Medbooker | Desenvolvimento full stack, saúde digital |
 | 003 | Portal de Notícias — Jornal do Commercio | Django, Python, HTML, CSS, Git |
 | 004 | MesoShell | C, Linux, Gestão de Processos, Git |
 | 005 | Produto Tensorial | C, OpenMP, Estruturas de Dados, Valgrind |
