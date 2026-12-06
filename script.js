@@ -94,18 +94,17 @@ if (form) {
     e.preventDefault();
 
     const fields = ['name', 'email', 'message'].map(n => form.elements[n]);
-    fields.forEach(f => f.removeAttribute('aria-invalid'));
+    fields.forEach(f => { f.removeAttribute('aria-invalid'); f.removeAttribute('aria-describedby'); });
+    const markInvalid = f => { f.setAttribute('aria-invalid', 'true'); f.setAttribute('aria-describedby', 'formFeedback'); f.focus(); };
 
     const empty = fields.find(f => !f.value.trim());
     if (empty) {
-      empty.setAttribute('aria-invalid', 'true');
-      empty.focus();
-      showFeedback('Preencha todos os campos.', 'error');
+      markInvalid(empty);
+      showFeedback('Preencha o campo "' + form.querySelector('label[for="' + empty.id + '"]').textContent + '".', 'error');
       return;
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.elements.email.value.trim())) {
-      form.elements.email.setAttribute('aria-invalid', 'true');
-      form.elements.email.focus();
+      markInvalid(form.elements.email);
       showFeedback('Informe um e-mail válido.', 'error');
       return;
     }
