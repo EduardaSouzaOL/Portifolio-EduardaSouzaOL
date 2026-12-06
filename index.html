@@ -27,6 +27,7 @@
         href="https://fonts.googleapis.com/css2?family=Boldonse&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;600;700;900&display=swap"
         rel="stylesheet" />
 
+    <link rel="preload" href="fonts/comfortaa-500.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
     <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -51,12 +52,24 @@
     <main id="conteudo">
 
         <!-- ABERTURA -->
-        <section id="inicio" class="hero container" aria-label="Apresentação">
+        <section id="inicio" class="hero hero--stage container" aria-label="Apresentação">
+            <div class="hero-stage">
+                <figure class="hero-photo">
+                    <img src="img/foto-em-pe-600.jpg"
+                        srcset="img/foto-em-pe-600.jpg 600w, img/foto-em-pe-900.jpg 900w"
+                        sizes="(max-width: 900px) 100vw, 46vw" width="600" height="800" fetchpriority="high"
+                        alt="Eduarda Souza em pé, sorrindo, de crachá laranja no hall do CESAR School" />
+                </figure>
+                <h1 class="hero-name"><span>Eduarda</span> <span>Souza</span></h1>
+                <div class="hero-side">
+                    <p class="status"><span class="status-dot" aria-hidden="true"></span>Procurando estágio em desenvolvimento</p>
+                    <p class="hero-tagline">Estudante de Ciência da Computação na CESAR School, pesquisadora em HPC no CESAR e desenvolvedora full stack no Medbooker.</p>
+                </div>
+                <svg class="hero-star hero-star--top" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 0 L57 30 L85 15 L70 43 L100 50 L70 57 L85 85 L57 70 L50 100 L43 70 L15 85 L30 57 L0 50 L30 43 L15 15 L43 30 Z"/></svg>
+                <svg class="hero-star hero-star--bottom" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 0 L57 30 L85 15 L70 43 L100 50 L70 57 L85 85 L57 70 L50 100 L43 70 L15 85 L30 57 L0 50 L30 43 L15 15 L43 30 Z"/></svg>
+            </div>
             <div class="hero-text">
-                <p class="eyebrow eyebrow--long">PORTFÓLIO / CIÊNCIA DA COMPUTAÇÃO</p>
-                <h1 class="hero-title">Eduarda<br />Souza.</h1>
-                <p class="status"><span class="status-dot" aria-hidden="true"></span>Procurando estágio em desenvolvimento</p>
-                <p class="lead">Estudo Ciência da Computação na CESAR School e sou pesquisadora em HPC no CESAR. Fora do CESAR, sou desenvolvedora full stack no Medbooker. Fui tech lead nos projetos em grupo, como o BROTOLAB, 1º lugar no HACKA/TS 2026.</p>
+                <p class="lead">Fui tech lead nos projetos em grupo, como o BROTOLAB, 1º lugar no HACKA/TS 2026. Fora do CESAR, trabalho no Medbooker, um sistema de agendamento médico em PHP.</p>
                 <ul class="proofs" role="list" aria-label="Destaques">
                     <li><strong>1º lugar</strong><span>HACKA/TS 2026 · 2º no Aries</span></li>
                     <li><strong>Tech lead</strong><span>nos projetos em grupo</span></li>
@@ -74,12 +87,6 @@
                     <a href="#contato">Falar comigo</a>
                 </p>
             </div>
-            <figure class="portrait">
-                <img src="img/foto-em-pe-600.jpg"
-                    srcset="img/foto-em-pe-600.jpg 600w, img/foto-em-pe-900.jpg 900w"
-                    sizes="(max-width: 860px) min(420px, 100vw), 297px" width="600" height="800" fetchpriority="high"
-                    alt="Eduarda Souza em pé, sorrindo, de crachá laranja no hall do CESAR School" />
-            </figure>
         </section>
 
         <!-- PROJETOS -->
