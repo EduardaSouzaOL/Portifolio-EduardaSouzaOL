@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Currículo (Projetos) · Maria Eduarda Souza de Oliveira</title>
+<!--
+  Fonte do PDF curriculo-eduarda-souza-projetos.pdf (versão gestão de projetos). Para gerar de novo: node cv/gerar-pdf.js
+  Formato pensado para ATS (Gupy, Kenoby, LinkedIn etc.):
+  - uma coluna só, sem tabelas, grids, flex lado a lado, ícones ou imagens;
+  - títulos de seção com nomes padrão;
+  - fontes de sistema (Carlito/Calibri/Arial), que viram texto TrueType no PDF.
+    Não use web fonts aqui: o Chromium as grava como Type 3 e alguns ATS não leem.
+  - sem letter-spacing nem text-transform, para o texto extraído sair igual ao visto.
+-->
+<style>
+  @page { size: A4; margin: 9mm 14mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Carlito, Calibri, Arial, "Liberation Sans", sans-serif; font-size: 9.6pt; line-height: 1.2; color: #1A1617; font-variant-ligatures: none; font-kerning: normal; }
+  a { color: inherit; text-decoration: none; }
+  h1 { font-size: 20pt; line-height: 1.1; font-weight: 700; }
+  .headline { margin-top: 2px; font-size: 11.5pt; font-weight: 700; color: #804000; }
+  .contact { margin-top: 2px; font-size: 9.4pt; }
+  h2 { margin: 6px 0 2px; padding-bottom: 2px; font-size: 11.5pt; font-weight: 700; color: #804000; border-bottom: 1px solid #E98E12; }
+  h3 { font-size: 9.8pt; font-weight: 700; }
+  .meta { font-size: 9.2pt; color: #4E4444; }
+  .item { margin-bottom: 3px; break-inside: avoid; }
+  ul { margin-top: 1px; padding-left: 15px; }
+  li { margin-bottom: 1px; }
+  p + p { margin-top: 1px; }
+  .skills p { margin-bottom: 1px; }
+</style>
+</head>
+<body>
+  <h1>Maria Eduarda Souza de Oliveira</h1>
+  <p class="headline">Gestão de Projetos e Produtos Digitais | Tech Lead | Estudante de Ciência da Computação</p>
+  <p class="contact">Recife, PE<span id="telefone"></span> | cc.mariaeduardasouza@gmail.com | linkedin.com/in/eduardasouzaol | github.com/EduardaSouzaOL<br />Portfólio: eduardasouzaol.github.io/Portifolio-EduardaSouzaOL</p>
+
+  <h2>Resumo profissional</h2>
+  <p>Estudante do 5º período de Ciência da Computação na CESAR School, com foco em gestão de projetos e produtos digitais. Fui tech lead em todos os projetos em grupo, coordenando times do planejamento à entrega, venci o HACKA/TS 2026 e fiquei em 2º lugar no Hackathon Aries 2026, com o projeto selecionado para o CESAR Innovation. Atuo em prospecção comercial e produtos digitais na Líder Biz, como desenvolvedora full stack no Medbooker e como pesquisadora no CESAR, o que me dá visão de negócio, produto e tecnologia. Busco estágio em gestão de projetos, produto ou PMO.</p>
+
+  <h2>Formação acadêmica</h2>
+  <div class="item">
+    <h3>Bacharelado em Ciência da Computação, CESAR School</h3>
+    <p class="meta">Recife, PE | 2025 – atual | 5º período</p>
+  </div>
+
+  <h2>Experiência profissional</h2>
+  <div class="item">
+    <h3>Prospecção Comercial e Produtos Digitais, Líder Biz</h3>
+    <p class="meta">Recife, PE | 11/2026 – atual</p>
+    <ul>
+      <li>Atuo na prospecção comercial de clientes e na gestão de produtos digitais no time de Luciana Bazante.</li>
+      <li>Conecto as demandas comerciais ao desenvolvimento, apoiando a definição de escopo e prioridades dos produtos.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <h3>Pesquisadora em HPC, CESAR</h3>
+    <p class="meta">Recife, PE | 10/2026 – atual</p>
+    <ul>
+      <li>Pesquisa na área de computação de alto desempenho (HPC).</li>
+    </ul>
+  </div>
+  <div class="item">
+    <h3>Desenvolvedora Full Stack, Medbooker</h3>
+    <p class="meta">Recife, PE | 11/2026 – atual</p>
+    <ul>
+      <li>Desenvolvo o front-end e o back-end do Medbooker, produto digital na área de saúde (medbooker.com.br), entregando funcionalidades em ciclos curtos com o time.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <h3>Monitora de Infraestrutura de Software, CESAR School</h3>
+    <p class="meta">Recife, PE | 08/2026 – atual | Processos, threads, OpenMP e MPI</p>
+  </div>
+  <div class="item">
+    <h3>Monitora de Introdução à Computação e Robótica, CESAR School</h3>
+    <p class="meta">Recife, PE | 2025 | Lógica de programação, algoritmos e robótica, a convite do docente Erick Simões</p>
+  </div>
+
+  <h2>Projetos e liderança</h2>
+  <div class="item">
+    <h3>BROTOLAB, tech lead (HACKA/TS 2026)</h3>
+    <p class="meta">2026 | Front-end, Kodiak (BBTS), Figma, LGPD</p>
+    <ul>
+      <li>Liderei o time em um hackathon de 24h: definição do problema, divisão de tarefas, prototipação no Figma e entrega de um app que indica ao cidadão o serviço certo do Conecta Recife.</li>
+      <li>Resultado: 1º lugar no Desafio 1, maior nota geral do evento e pessoa destaque.</li>
+      <li>Garanti os requisitos de LGPD para dados de saúde e levei as telas do Figma ao front-end no Kodiak (BBTS).</li>
+    </ul>
+  </div>
+  <div class="item">
+    <h3>Portal Jornal do Commercio, tech lead</h3>
+    <p class="meta">2025 | Python, Django, HTML, CSS, Git</p>
+    <ul>
+      <li>Liderei o time em projeto com cliente real: levantamento de requisitos a partir da queda de engajamento do portal, priorização e entrega de recomendações por tags, comunidades, quiz gamificado e dashboard administrativo de engajamento.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <h3>Projetos técnicos individuais</h3>
+    <p class="meta">MesoShell (shell em C com processos e comunicação entre processos) | Produto Tensorial (C, OpenMP, Valgrind)</p>
+  </div>
+
+  <h2>Prêmios e atividades complementares</h2>
+  <ul>
+    <li>HACKA/TS 2026 (Porto Digital, BBTS e Stefanini): 1º lugar no Desafio 1, maior nota geral e pessoa destaque, como tech lead.</li>
+    <li>Hackathon Aries 2026: 2º lugar e pessoa destaque; o projeto entrou no CESAR Innovation.</li>
+    <li>Aprovada no processo seletivo da FORJA para desenvolvimento de jogos com Unity (2026).</li>
+    <li>Palestrante no REC'n'Play 2025, sobre prática de desenvolvimento de jogos (comunicação para público amplo).</li>
+  </ul>
+
+  <h2>Competências</h2>
+  <div class="skills">
+    <p><strong>Gestão:</strong> gestão de projetos, liderança de times, metodologias ágeis, definição de escopo, priorização, levantamento de requisitos, comunicação com cliente, prospecção comercial</p>
+    <p><strong>Produto e design:</strong> produtos digitais, UX/UI, prototipação no Figma, LGPD</p>
+    <p><strong>Ferramentas:</strong> Figma, Git, GitHub, VS Code</p>
+    <p><strong>Técnico:</strong> Python, Django, JavaScript, HTML, CSS, Java, C, OpenMP, MPI, computação de alto desempenho (HPC)</p>
+  </div>
+
+  <h2>Idiomas</h2>
+  <p>Português: nativo | Inglês: intermediário</p>
+
+</body>
+</html>
