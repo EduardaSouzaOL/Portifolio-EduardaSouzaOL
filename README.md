@@ -27,9 +27,10 @@ Site estático de portfólio com design moderno e responsivo, contendo seções 
 
 | # | Projeto | Tecnologias |
 |---|---------|-------------|
-| 001 | Portal de Notícias — Jornal do Commercio | Django, Python, HTML, CSS, Git |
-| 002 | MesoShell | C, Linux, Gestão de Processos, Git |
-| 003 | Produto Tensorial | C, OpenMP, Estruturas de Dados, Valgrind |
+| 001 | BROTOLAB — HACKA/TS 2026 (1º lugar, Desafio 1) | Kodiak (BBTS), Figma, front-end orientado a API |
+| 002 | Portal de Notícias — Jornal do Commercio | Django, Python, HTML, CSS, Git |
+| 003 | MesoShell | C, Linux, Gestão de Processos, Git |
+| 004 | Produto Tensorial | C, OpenMP, Estruturas de Dados, Valgrind |
 
 
 ---
@@ -51,7 +52,7 @@ portfolio/
 ├── index.html          # Estrutura principal da página
 ├── style.css           # Estilos e layout
 ├── script.js           # Interatividade e animações
-├── jornal-commercio.jpg  # Imagem do projeto destaque
+├── jornal-commercio.jpg  # Imagem do projeto Jornal do Commercio
 └── foto-Recnplay.jpeg  # Foto pessoal
 ```
 
