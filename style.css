@@ -476,3 +476,114 @@ body.modal-open { overflow: hidden; }
   .nav-links a { font-size: 12.5px; }
   .hero-title { font-size: 56px; }
 }
+
+
+/* ============================================================
+   ESTRUTURA EDITORIAL (referência "editorial brutalista")
+   Mantém cores e fontes da identidade; muda escala, formas e ritmo.
+============================================================ */
+:root { --max: 1200px; --r-card: 32px; --r-card-sm: 24px; --r-pill: 64px; }
+
+/* Títulos de exibição: caixa alta, entrelinha 0.9, tracking apertado */
+.hero-title, .section-title, .project-title, .modal-title {
+  text-transform: uppercase;
+  line-height: .9;
+  letter-spacing: -.03em;
+}
+.hero-title { font-size: clamp(64px, 10.4vw, 150px); letter-spacing: -.045em; }
+.section-title { font-size: clamp(48px, 7vw, 96px); }
+.project-title { font-size: clamp(32px, 3.4vw, 48px); }
+.modal-title { font-size: clamp(34px, 5vw, 48px); margin-bottom: 8px; }
+.section-intro { gap: 16px; margin-bottom: 40px; }
+
+/* Navegação em pílula flutuante */
+.site-header { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; padding-top: 16px; }
+.nav {
+  min-height: 0;
+  max-width: calc(var(--max) + 2 * var(--gutter));
+  padding: 8px 8px 8px 24px;
+  margin-inline: auto;
+  width: calc(100% - 2 * var(--gutter));
+  background: rgba(20, 17, 18, .88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid #2A2425;
+  border-radius: 48px;
+}
+.nav::after { display: none; }
+.nav-links { gap: 4px; }
+.nav-links a { padding: 0 18px; border-radius: 48px; color: var(--cinza-claro); transition: background-color .18s var(--ease), color .18s var(--ease); }
+.nav-links a:hover { color: var(--branco-quente); background: #2A2425; }
+.nav-links a.active { color: var(--preto); background: var(--branco-quente); }
+
+/* Botões: um pouco maiores, raio de 8px */
+.btn { border-radius: 8px; padding: 14px 24px; font-size: 16px; min-height: 48px; }
+.btn--dark, .btn--outline-dark { padding: 12px 20px; font-size: 15px; }
+.btn--ghost { border-width: 1.5px; }
+
+/* Tags em pílula */
+.tags li, .modal-info .tags li { border-radius: var(--r-pill); padding: 5px 12px; }
+
+/* Cards planos com cantos generosos */
+.project-list { gap: 24px; }
+.project-card { border: 0; border-radius: var(--r-card); }
+.project-body { padding: 32px 40px; gap: 14px; }
+.portrait img, .photo img { border-radius: var(--r-card-sm); }
+.terminal { border-radius: var(--r-card-sm); padding: 24px; }
+.circuit { border-radius: var(--r-card-sm); }
+.modal { border-radius: var(--r-card); padding: 32px; }
+.modal-visual, .modal-gallery img { border-radius: var(--r-card-sm); }
+
+/* Ritmo: 80px entre seções */
+.section { padding-block: 80px; }
+.about-details { margin-top: 96px; }
+
+/* Contato: bloco claro com topo em arco */
+.contact { padding-top: 80px; padding-bottom: 32px; }
+.contact-card {
+  background: var(--branco-quente);
+  color: var(--preto);
+  border-radius: 64px 64px 0 0;
+  padding: 64px clamp(24px, 5vw, 64px) 56px;
+}
+.contact-card .eyebrow { color: var(--marrom); }
+.contact-card .eyebrow::before { background: var(--laranja); }
+.contact-card .muted { color: var(--texto-card); }
+.contact-card .channels a { border-bottom-color: var(--borda-card); }
+.contact-card .channel-value { color: var(--texto-card); }
+.contact-card .channel-value--accent, .contact-card .channels a:hover .channel-value { color: var(--marrom); }
+.contact-card .field label { color: var(--texto-card); }
+.contact-card .field input, .contact-card .field textarea { background: #fff; color: var(--preto); border-color: #9A8C8D; }
+.contact-card .field input:focus, .contact-card .field textarea:focus { border-color: var(--preto); }
+.contact-card .form-feedback.success { color: var(--marrom); }
+.contact-card .form-feedback.error { color: #B3261E; }
+.contact-card .btn--primary { background: var(--preto); color: var(--branco-quente); }
+.contact-card .btn--primary:hover { background: #2A2425; }
+.contact-card :focus-visible { outline-color: var(--preto); }
+.site-footer { margin-top: 32px; }
+.contact-card .section-title { font-size: clamp(44px, 5.4vw, 80px); }
+.section-title, .project-title, .modal-title { overflow-wrap: break-word; hyphens: manual; }
+
+@media (max-width: 860px) {
+  .project-body { padding: 24px 22px 26px; }
+  .contact-card { border-radius: 40px 40px 0 0; padding: 48px 22px 40px; }
+  .section { padding-block: 56px; }
+}
+@media (max-width: 520px) {
+  .site-header { padding-top: 10px; }
+  .nav { width: calc(100% - 20px); padding: 6px 6px 6px 16px; }
+  .nav-links { gap: 0; }
+  .nav-links a { padding: 0 9px; font-size: 13px; }
+  .brand { font-size: 14px; }
+  .hero-title { font-size: 68px; }
+  .section-title, .contact-card .section-title { font-size: 40px; }
+  .project-title { font-size: 30px; }
+  .modal { padding: 20px; border-radius: var(--r-card-sm); }
+}
+@media (max-width: 360px) {
+  .nav-links a { padding: 0 6px; font-size: 12px; }
+  .brand { font-size: 12px; }
+  .hero-title { font-size: 56px; }
+  .section-title, .contact-card .section-title { font-size: 34px; }
+  .project-title { font-size: 26px; }
+}
