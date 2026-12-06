@@ -456,6 +456,7 @@ section {
 }
 
 .project-card.featured h3 { font-size: 1.8rem; }
+.project-card.featured > * { min-width: 0; }
 
 .featured-badge {
   position: absolute;
@@ -482,6 +483,75 @@ section {
   color: var(--ink-soft);
   text-align: center;
   padding: 1rem;
+}
+
+/* BROTOLAB — conteúdo do destaque */
+.award {
+  font-family: var(--mono);
+  font-size: .72rem;
+  letter-spacing: .04em;
+  color: var(--accent2);
+  background: rgba(61,107,79,.1);
+  border-left: 3px solid var(--accent2);
+  padding: .5rem .75rem;
+  border-radius: 2px;
+}
+
+.project-meta {
+  font-family: var(--mono);
+  font-size: .65rem;
+  letter-spacing: .06em;
+  color: var(--ink-soft);
+  margin-top: -.5rem;
+}
+
+div.project-desc { display: flex; flex-direction: column; gap: .75rem; }
+.project-desc strong { font-weight: 500; color: var(--ink); }
+.desc-label { color: var(--ink); font-weight: 400; margin-bottom: -.4rem; }
+
+.feature-list { display: flex; flex-direction: column; gap: .35rem; }
+.feature-list li { position: relative; padding-left: 1.1rem; }
+.feature-list li::before {
+  content: '';
+  position: absolute;
+  left: 0; top: .65em;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.project-team { font-size: .85rem; }
+
+.project-thumb {
+  border-radius: 4px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* BROTOLAB — fotos do evento */
+.featured-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.featured-gallery figure { display: flex; flex-direction: column; gap: .5rem; }
+
+.featured-gallery img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.featured-gallery figcaption {
+  font-family: var(--mono);
+  font-size: .62rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
 }
 
 /* ============================================================
