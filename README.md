@@ -83,6 +83,7 @@ portfolio/
 
 | Canal | Link |
 |-------|------|
+| 📸 Instagram | [@maduoncode](https://www.instagram.com/maduoncode/) |
 | 📧 Email | [cc.mariaeduardasouza@gmail.com](mailto:cc.mariaeduardasouza@gmail.com) |
 | 💼 LinkedIn | [linkedin.com/in/eduardasouzaol](https://www.linkedin.com/in/eduardasouzaol) |
 | 🐙 GitHub | [github.com/EduardaSouzaOL](https://github.com/EduardaSouzaOL) |
