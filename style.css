@@ -260,6 +260,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .facts { display: flex; flex-wrap: wrap; gap: 8px 32px; padding-top: 12px; }
 .facts dt { font-family: var(--mono); font-size: 11px; line-height: 18px; color: var(--laranja); text-transform: uppercase; }
 .facts dd { font-weight: 600; }
+.facts dd a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--laranja); }
+.hero-sub { max-width: 52ch; }
 
 .about-side { flex: 0 0 auto; width: min(520px, 100%); display: flex; flex-direction: column; gap: 24px; }
 
@@ -350,7 +352,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
   margin-top: 35px;
 }
-.site-footer .caption { color: var(--cinza-rosado); font-size: 11px; }
+.site-footer .caption { color: var(--cinza-rosado); font-size: 11px; text-align: right; }
 
 /* ============================================================
    POP-UPS DOS PROJETOS

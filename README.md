@@ -65,12 +65,12 @@ portfolio/
 
 1. Clone ou baixe o repositório:
    ```bash
-   git clone https://github.com/EduardaSouzaOL/portfolio.git
+   git clone https://github.com/EduardaSouzaOL/Portifolio-EduardaSouzaOL.git
    ```
 
 2. Navegue até a pasta do projeto:
    ```bash
-   cd portfolio
+   cd Portifolio-EduardaSouzaOL
    ```
 
 3. Abra o `index.html` diretamente no navegador **ou** use uma extensão como **Live Server** (VS Code) para melhor experiência.
