@@ -54,7 +54,7 @@
                     srcset="img/foto-em-pe-600.jpg 600w, img/foto-em-pe-900.jpg 900w"
                     sizes="(max-width: 860px) min(420px, 100vw), 297px" width="600" height="800" fetchpriority="high"
                     alt="Eduarda Souza em pé, sorrindo, de crachá laranja no hall do CESAR School" />
-                <figcaption class="caption">01 / Retrato</figcaption>
+                <figcaption class="caption portrait-caption">01 / Retrato</figcaption>
             </figure>
         </section>
 
@@ -65,12 +65,15 @@
                     <p class="eyebrow eyebrow--plain">01 / PROJETOS</p>
                     <h2 id="projetos-titulo" class="section-title">Projetos selecionados</h2>
                     <p class="muted">Do problema à decisão de projeto: o que construí, por que e com quem.</p>
+                    <a href="#todos-projetos" class="btn btn--light">Ver todos os projetos <span aria-hidden="true">↓</span></a>
                 </header>
 
-                <div class="project-list">
+                <ul class="carousel" role="list" tabindex="0" aria-label="Carrossel de projetos: role para o lado ou use a lista Todos os projetos">
 
                     <!-- 01 — BROTOLAB -->
-                    <article class="project-card reveal">
+                    <li class="slide" aria-roledescription="slide" aria-label="1 de 5">
+                        <p class="slide-meta" aria-hidden="true"><span>01 / 05</span><span class="hint-desktop">Role para o lado</span><span class="hint-touch">Deslize para o lado</span></p>
+                    <article class="project-card">
                         <figure class="project-cover project-cover--photo">
                             <img src="img/brotolab-premiacao-1400.jpg"
                                 srcset="img/brotolab-premiacao-700.jpg 700w, img/brotolab-premiacao-1400.jpg 1400w"
@@ -93,12 +96,15 @@
                                 <li>GovTech</li>
                                 <li>UX</li>
                             </ul>
-                            <button type="button" class="btn btn--dark" data-open="modal-brotolab" aria-haspopup="dialog">Saiba mais<span class="sr-only"> sobre o BROTOLAB</span> <span class="arrow" aria-hidden="true">↗</span></button>
+                            <button type="button" class="btn btn--dark" data-open="modal-brotolab" aria-haspopup="dialog"><span class="sr-only">Ver </span>Detalhes do BROTOLAB <span class="arrow" aria-hidden="true">↗</span></button>
                         </div>
                     </article>
+                    </li>
 
                     <!-- 02 — Medbooker -->
-                    <article class="project-card reveal">
+                    <li class="slide" aria-roledescription="slide" aria-label="2 de 5">
+                        <p class="slide-meta" aria-hidden="true"><span>02 / 05</span><span class="hint-desktop">Role para o lado</span><span class="hint-touch">Deslize para o lado</span></p>
+                    <article class="project-card">
                         <figure class="project-cover">
                             <img src="img/identidade/circuito.svg" width="520" height="260" alt="" />
                             <figcaption class="fig-caption"><span>FIG. 02 / SAÚDE DIGITAL</span><span class="fig-code">ES—02</span></figcaption>
@@ -113,12 +119,15 @@
                                 <li>Saúde digital</li>
                                 <li>CESAR</li>
                             </ul>
-                            <button type="button" class="btn btn--dark" data-open="modal-medbooker" aria-haspopup="dialog">Saiba mais<span class="sr-only"> sobre o Medbooker</span> <span class="arrow" aria-hidden="true">↗</span></button>
+                            <button type="button" class="btn btn--dark" data-open="modal-medbooker" aria-haspopup="dialog"><span class="sr-only">Ver </span>Detalhes do Medbooker <span class="arrow" aria-hidden="true">↗</span></button>
                         </div>
                     </article>
+                    </li>
 
                     <!-- 03 — Jornal do Commercio -->
-                    <article class="project-card reveal">
+                    <li class="slide" aria-roledescription="slide" aria-label="3 de 5">
+                        <p class="slide-meta" aria-hidden="true"><span>03 / 05</span><span class="hint-desktop">Role para o lado</span><span class="hint-touch">Deslize para o lado</span></p>
+                    <article class="project-card">
                         <figure class="project-cover project-cover--photo">
                             <img src="jornal-commercio.jpg" width="800" height="525" loading="lazy"
                                 alt="Mockup da home logada do portal do Jornal do Commercio" />
@@ -138,12 +147,15 @@
                                 <li>Python</li>
                                 <li>HTML/CSS</li>
                             </ul>
-                            <button type="button" class="btn btn--dark" data-open="modal-jc" aria-haspopup="dialog">Saiba mais<span class="sr-only"> sobre o Portal Jornal do Commercio</span> <span class="arrow" aria-hidden="true">↗</span></button>
+                            <button type="button" class="btn btn--dark" data-open="modal-jc" aria-haspopup="dialog"><span class="sr-only">Ver </span>Detalhes do portal <span class="arrow" aria-hidden="true">↗</span></button>
                         </div>
                     </article>
+                    </li>
 
                     <!-- 04 — MesoShell -->
-                    <article class="project-card reveal">
+                    <li class="slide" aria-roledescription="slide" aria-label="4 de 5">
+                        <p class="slide-meta" aria-hidden="true"><span>04 / 05</span><span class="hint-desktop">Role para o lado</span><span class="hint-touch">Deslize para o lado</span></p>
+                    <article class="project-card">
                         <figure class="project-cover">
                             <img src="img/identidade/sinal-digital.svg" width="428" height="214" alt="" />
                             <figcaption class="fig-caption"><span>FIG. 04 / ESTUDO VISUAL</span><span class="fig-code">ES—04</span></figcaption>
@@ -158,12 +170,15 @@
                                 <li>Processos</li>
                                 <li>Linux</li>
                             </ul>
-                            <button type="button" class="btn btn--dark" data-open="modal-mesoshell" aria-haspopup="dialog">Saiba mais<span class="sr-only"> sobre o MesoShell</span> <span class="arrow" aria-hidden="true">↗</span></button>
+                            <button type="button" class="btn btn--dark" data-open="modal-mesoshell" aria-haspopup="dialog"><span class="sr-only">Ver </span>Detalhes do MesoShell <span class="arrow" aria-hidden="true">↗</span></button>
                         </div>
                     </article>
+                    </li>
 
                     <!-- 05 — Produto Tensorial -->
-                    <article class="project-card reveal">
+                    <li class="slide" aria-roledescription="slide" aria-label="5 de 5">
+                        <p class="slide-meta" aria-hidden="true"><span>05 / 05</span><span class="hint-desktop">Role para o lado</span><span class="hint-touch">Deslize para o lado</span></p>
+                    <article class="project-card">
                         <figure class="project-cover">
                             <img src="img/identidade/rede-de-nos.svg" width="550" height="275" alt="" />
                             <figcaption class="fig-caption"><span>FIG. 05 / ESTUDO VISUAL</span><span class="fig-code">ES—05</span></figcaption>
@@ -182,10 +197,22 @@
                                 <li>OpenMP</li>
                                 <li>Memória</li>
                             </ul>
-                            <button type="button" class="btn btn--dark" data-open="modal-tensorial" aria-haspopup="dialog">Saiba mais<span class="sr-only"> sobre o Produto Tensorial</span> <span class="arrow" aria-hidden="true">↗</span></button>
+                            <button type="button" class="btn btn--dark" data-open="modal-tensorial" aria-haspopup="dialog"><span class="sr-only">Ver </span>Detalhes do Produto Tensorial <span class="arrow" aria-hidden="true">↗</span></button>
                         </div>
                     </article>
+                    </li>
 
+                </ul>
+
+                <div class="all-projects" id="todos-projetos">
+                    <h3 class="all-projects-title">Todos os projetos</h3>
+                    <ul class="all-projects-list" role="list">
+                        <li><button type="button" data-open="modal-brotolab" aria-haspopup="dialog"><span>BROTOLAB</span><span aria-hidden="true">↗</span></button></li>
+                        <li><button type="button" data-open="modal-medbooker" aria-haspopup="dialog"><span>Medbooker</span><span aria-hidden="true">↗</span></button></li>
+                        <li><button type="button" data-open="modal-jc" aria-haspopup="dialog"><span>Portal Jornal do Commercio</span><span aria-hidden="true">↗</span></button></li>
+                        <li><button type="button" data-open="modal-mesoshell" aria-haspopup="dialog"><span>MesoShell</span><span aria-hidden="true">↗</span></button></li>
+                        <li><button type="button" data-open="modal-tensorial" aria-haspopup="dialog"><span>Produto Tensorial</span><span aria-hidden="true">↗</span></button></li>
+                    </ul>
                 </div>
             </div>
         </section>
@@ -220,24 +247,16 @@
                             <div><dt>Atuação</dt><dd>Pesquisadora no <a href="https://www.cesar.org.br/" target="_blank" rel="noopener">CESAR<span class="sr-only"> (abre em nova aba)</span></a></dd></div>
                             <div><dt>E-mail CESAR</dt><dd><a href="mailto:meso@cesar.school">meso@cesar.school</a></dd></div>
                         </dl>
-                        <div class="personal-photos">
-                            <p class="eyebrow eyebrow--plain">FOTOS PESSOAIS</p>
-                            <div class="photo-row">
-                                <figure class="photo">
-                                    <img src="img/foto-sentada-600.jpg"
-                                        srcset="img/foto-sentada-600.jpg 600w, img/foto-sentada-900.jpg 900w"
-                                        sizes="270px" width="600" height="800" loading="lazy"
-                                        alt="Eduarda Souza sentada em um banco laranja, sorrindo, no CESAR School" />
-                                    <figcaption class="caption">02 / Foto complementar</figcaption>
-                                </figure>
-                                <figure class="photo">
-                                    <img src="foto-Recnplay.jpeg" width="904" height="1356" loading="lazy"
-                                        alt="Eduarda Souza sorrindo com um microfone na mão, como palestrante do REC'n'Play" />
-                                    <figcaption class="caption">03 / Palestrante no REC'n'Play</figcaption>
-                                </figure>
-                            </div>
-                        </div>
                     </div>
+
+                    <figure class="about-photo reveal">
+                        <p class="eyebrow eyebrow--plain">FOTOS PESSOAIS</p>
+                        <img src="img/foto-sentada-900.jpg"
+                            srcset="img/foto-sentada-600.jpg 600w, img/foto-sentada-900.jpg 900w"
+                            sizes="(max-width: 860px) 100vw, 532px" width="900" height="1200" loading="lazy"
+                            alt="Eduarda Souza sentada em um banco laranja, sorrindo, no CESAR School" />
+                        <figcaption class="caption">02 / Foto complementar</figcaption>
+                    </figure>
 
                     <div class="about-side reveal">
                         <div class="terminal">
