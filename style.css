@@ -676,7 +676,7 @@ summary.nav-cv { cursor: pointer; list-style: none; }
 summary.nav-cv::-webkit-details-marker { display: none; }
 .nav-cv-menu { position: relative; }
 .nav-cv-list {
-  position: absolute; right: 0; top: calc(100% + 8px); z-index: 20; min-width: 160px;
+  position: absolute; right: 0; top: calc(100% + 8px); z-index: 20; min-width: 190px;
   display: flex; flex-direction: column; padding: 6px;
   border: 1px solid var(--linha); border-radius: 16px; background: rgba(20, 17, 18, .96);
 }
