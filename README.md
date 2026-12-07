@@ -13,9 +13,9 @@ Site estático de portfólio com design moderno e responsivo, contendo seções 
 ## ✨ Funcionalidades
 
 - **Identidade visual própria** (Figma): preto, branco quente, laranja, azul e vermelho, com a estampa tecnológica de fundo
-- **Abertura pensada para avaliadores**: frase de valor, provas (1º lugar no HACKA/TS 2026, tech lead, full stack no Medbooker) e botão de currículo
+- **Abertura pensada para avaliadores**: frase de valor, provas (1º lugar no HACKA/TS 2026, tech lead, full stack no MedBooker) e botão de currículo
 - **Currículos em PDF**, em formato ATS: desenvolvimento (`curriculo-eduarda-souza.pdf`, de `cv/curriculo.html`) e gestão de projetos (`curriculo-eduarda-souza-projetos.pdf`, de `cv/curriculo-projetos.html`). Gere os dois com `node cv/gerar-pdf.js`
-- **Projetos em destaque** (BROTOLAB e Medbooker) com o meu papel, e carrossel com os outros projetos
+- **Projetos em destaque** (BROTOLAB e MedBooker) com o meu papel, e carrossel com os outros projetos
 - **Pop-ups "Detalhes"** com o problema, a solução e a minha parte em cada projeto
 - **Navegação responsiva**
 - **Seção Experiência** com a trajetória do mais recente para o mais antigo
@@ -30,7 +30,7 @@ Site estático de portfólio com design moderno e responsivo, contendo seções 
 | # | Projeto | Tecnologias |
 |---|---------|-------------|
 | 001 | BROTOLAB — HACKA/TS 2026 (1º lugar, Desafio 1) | Kodiak (BBTS), Figma, front-end orientado a API |
-| 002 | Medbooker | Desenvolvimento full stack, saúde digital |
+| 002 | MedBooker | Desenvolvimento full stack, saúde digital |
 | 003 | Portal de Notícias — Jornal do Commercio | Django, Python, HTML, CSS, Git |
 | 004 | MesoShell | C, Linux, Gestão de Processos, Git |
 | 005 | Produto Tensorial | C, OpenMP, Estruturas de Dados, Valgrind |
