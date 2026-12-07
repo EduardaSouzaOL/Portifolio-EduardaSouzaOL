@@ -130,12 +130,14 @@ if (form) {
   });
 }
 
-// Menu de currículos no topo: fecha ao clicar fora ou apertar Esc
+// Menus de currículos: fecham ao clicar fora ou apertar Esc
 (() => {
-  const menu = document.querySelector('.nav-cv-menu');
-  if (!menu) return;
-  document.addEventListener('click', (e) => { if (!menu.contains(e.target)) menu.open = false; });
+  const menus = document.querySelectorAll('.nav-cv-menu');
+  document.addEventListener('click', (e) => {
+    menus.forEach((m) => { if (!m.contains(e.target)) m.open = false; });
+  });
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
+    if (e.key !== 'Escape') return;
+    menus.forEach((m) => { if (m.open) { m.open = false; m.querySelector('summary').focus(); } });
   });
 })();
