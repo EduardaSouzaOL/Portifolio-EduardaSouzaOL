@@ -821,3 +821,24 @@ body.modal-open { overflow: hidden; }
   .hero-tagline { padding-right: 36px; }
   .hero-side .status { white-space: normal; }
 }
+
+/* ============================================================
+   AJUSTES RESPONSIVOS (revisão 360 a 1440 px)
+============================================================ */
+.site-footer .caption a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 900px) {
+  .contact-form { max-width: none; }
+}
+@media (max-width: 520px) {
+  .hero-links { gap: 0 16px; }
+  .channels a { flex-direction: column; align-items: flex-start; justify-content: center; gap: 0; padding: 10px 0; }
+  .channel-value { text-align: left; overflow-wrap: normal; }
+  .site-footer { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .site-footer .caption { text-align: left; }
+}
+@media (max-width: 400px) {
+  .hero-links a { font-size: 14px; }
+  .hero-links { gap: 0 14px; }
+}
+.facts dd a { display: inline-block; padding-block: 12px; margin-block: -12px; }
+@media (min-width: 601px) { .nav .brand { display: inline-flex; align-items: center; min-height: 44px; } }
