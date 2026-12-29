@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 336">
+  <rect x="0" y="0" width="600" height="336" fill="#F8B24B" rx="18" />
+  <rect x="87" y="16" width="199" height="282" fill="#161313" rx="24" />
+  <rect x="94" y="23" width="185" height="268" fill="#FFFBFB" rx="18" />
+  <text x="107" y="60" font-size="18" font-weight="900" fill="#263A87" font-family="Inter">Conecta Recife</text>
+  <text x="107" y="95" font-size="19" font-weight="700" fill="#161313" font-family="Inter">Para você</text>
+  <rect x="105" y="116" width="163" height="41" fill="#E3E8FF" rx="9" />
+  <text x="115" y="141" font-size="14" font-weight="600" fill="#263A87" font-family="Inter">Marcar consulta</text>
+  <rect x="105" y="168" width="163" height="41" fill="#E3E8FF" rx="9" />
+  <text x="115" y="193" font-size="14" font-weight="600" fill="#263A87" font-family="Inter">Ver pedidos</text>
+  <rect x="105" y="220" width="163" height="41" fill="#E3E8FF" rx="9" />
+  <text x="115" y="245" font-size="14" font-weight="600" fill="#263A87" font-family="Inter">Meus serviços</text>
+  <rect x="314" y="16" width="199" height="282" fill="#161313" rx="24" />
+  <rect x="321" y="23" width="185" height="268" fill="#FFFBFB" rx="18" />
+  <text x="334" y="60" font-size="18" font-weight="900" fill="#263A87" font-family="Inter">Conecta Recife</text>
+  <text x="334" y="95" font-size="19" font-weight="700" fill="#161313" font-family="Inter">Sua consulta</text>
+  <rect x="332" y="116" width="163" height="41" fill="#E3E8FF" rx="9" />
+  <text x="342" y="141" font-size="14" font-weight="600" fill="#263A87" font-family="Inter">Pedido enviado</text>
+  <rect x="332" y="168" width="163" height="41" fill="#E3E8FF" rx="9" />
+  <text x="342" y="193" font-size="14" font-weight="600" fill="#263A87" font-family="Inter">Em análise</text>
+  <rect x="332" y="220" width="163" height="41" fill="#E3E8FF" rx="9" />
+  <text x="342" y="245" font-size="14" font-weight="600" fill="#263A87" font-family="Inter">Confirmação</text>
+  <text x="175" y="323" font-size="18" font-weight="400" fill="#161313" font-family="IBM Plex Mono">INTERFACE ILUSTRATIVA</text>
+</svg>

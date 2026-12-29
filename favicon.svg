@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#000"/><text x="32" y="43" font-family="Inter, Arial, Helvetica, sans-serif" font-size="30" font-weight="900" text-anchor="middle" fill="#E98E12">ES</text></svg>
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="512" height="512" rx="112" fill="#000000"/>
+<g transform="translate(48.333 56.320) scale(1.33120)">
+<path d="M66 66V234" stroke-width="39" stroke="#FFFBFB"/>
+<path d="M90 42H138C195 42 237 75 244.2 126" stroke-width="39" stroke="#E98E12"/>
+<path d="M244.2 174C237 225 195 258 138 258H90" stroke-width="39" stroke="#E98E12"/>
+<path d="M91.5 42C91.5 56.0833 80.0833 67.5 66 67.5C51.9167 67.5 40.5 56.0833 40.5 42C40.5 27.9167 51.9167 16.5 66 16.5C80.0833 16.5 91.5 27.9167 91.5 42Z" stroke-width="21" stroke="#FFFBFB"/>
+<path d="M91.5 258C91.5 272.083 80.0833 283.5 66 283.5C51.9167 283.5 40.5 272.083 40.5 258C40.5 243.917 51.9167 232.5 66 232.5C80.0833 232.5 91.5 243.917 91.5 258Z" stroke-width="21" stroke="#FFFBFB"/>
+<path d="M271.5 150C271.5 164.083 260.083 175.5 246 175.5C231.917 175.5 220.5 164.083 220.5 150C220.5 135.917 231.917 124.5 246 124.5C260.083 124.5 271.5 135.917 271.5 150Z" stroke-width="21" stroke="#E98E12"/>
+</g>
+</svg>

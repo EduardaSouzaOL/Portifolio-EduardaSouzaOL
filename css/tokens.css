@@ -1,0 +1,21 @@
+@font-face {
+  font-family: Inter;
+  src: url(../fonts/inter.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url(../fonts/mono.woff2) format("woff2");
+  font-display: swap;
+}
+:root {
+  --ink: #171311;
+  --paper: #f8f4f0;
+  --white: #fffbfb;
+  --orange: #e98e12;
+  --muted: #d9d9d9;
+  --mono: "IBM Plex Mono", monospace;
+  --gap: clamp(24px, 5vw, 76px);
+  --radius: 18px;
+}
