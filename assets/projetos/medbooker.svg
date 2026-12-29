@@ -2,21 +2,21 @@
   <rect x="0" y="0" width="600" height="336" fill="#B4E6DA" rx="18" />
   <rect x="42" y="25" width="516" height="264" fill="#FFFBFB" rx="14" />
   <rect x="42" y="25" width="133" height="264" fill="#103D41" rx="12" />
-  <text x="56" y="62" font-size="18" font-weight="900" fill="#FFFBFB" font-family="Inter">MedBooker</text>
-  <text x="58" y="110" font-size="14" font-weight="600" fill="#FFFBFB" font-family="Inter">Agenda</text>
-  <text x="58" y="146" font-size="14" font-weight="600" fill="#FFFBFB" font-family="Inter">Pacientes</text>
-  <text x="58" y="182" font-size="14" font-weight="600" fill="#FFFBFB" font-family="Inter">Documentos</text>
-  <text x="58" y="218" font-size="14" font-weight="600" fill="#FFFBFB" font-family="Inter">Financeiro</text>
-  <text x="200" y="65" font-size="24" font-weight="900" fill="#161313" font-family="Inter">Minha agenda</text>
-  <text x="201" y="98" font-size="14" font-weight="400" fill="#161313" font-family="IBM Plex Mono">SEG   09       TER   10       QUA   11</text>
-  <text x="201" y="140" font-size="14" font-weight="600" fill="#161313" font-family="Inter">9h</text>
+  <text x="56" y="62" font-size="18" font-weight="900" fill="#FFFBFB" font-family="Inter, Arial, sans-serif">MedBooker</text>
+  <text x="58" y="110" font-size="14" font-weight="600" fill="#FFFBFB" font-family="Inter, Arial, sans-serif">Agenda</text>
+  <text x="58" y="146" font-size="14" font-weight="600" fill="#FFFBFB" font-family="Inter, Arial, sans-serif">Pacientes</text>
+  <text x="58" y="182" font-size="14" font-weight="600" fill="#FFFBFB" font-family="Inter, Arial, sans-serif">Documentos</text>
+  <text x="58" y="218" font-size="14" font-weight="600" fill="#FFFBFB" font-family="Inter, Arial, sans-serif">Financeiro</text>
+  <text x="200" y="65" font-size="24" font-weight="900" fill="#161313" font-family="Inter, Arial, sans-serif">Minha agenda</text>
+  <text x="201" y="98" font-size="14" font-weight="400" fill="#161313" font-family="IBM Plex Mono, monospace">SEG   09       TER   10       QUA   11</text>
+  <text x="201" y="140" font-size="14" font-weight="600" fill="#161313" font-family="Inter, Arial, sans-serif">9h</text>
   <rect x="247" y="116" width="284" height="40" fill="#D6F3E9" rx="7" />
-  <text x="260" y="141" font-size="15" font-weight="600" fill="#161313" font-family="Inter">Consulta confirmada</text>
-  <text x="201" y="191" font-size="14" font-weight="600" fill="#161313" font-family="Inter">10h</text>
+  <text x="260" y="141" font-size="15" font-weight="600" fill="#161313" font-family="Inter, Arial, sans-serif">Consulta confirmada</text>
+  <text x="201" y="191" font-size="14" font-weight="600" fill="#161313" font-family="Inter, Arial, sans-serif">10h</text>
   <rect x="247" y="167" width="284" height="40" fill="#E3E8FF" rx="7" />
-  <text x="260" y="192" font-size="15" font-weight="600" fill="#161313" font-family="Inter">Retorno</text>
-  <text x="201" y="242" font-size="14" font-weight="600" fill="#161313" font-family="Inter">11h</text>
+  <text x="260" y="192" font-size="15" font-weight="600" fill="#161313" font-family="Inter, Arial, sans-serif">Retorno</text>
+  <text x="201" y="242" font-size="14" font-weight="600" fill="#161313" font-family="Inter, Arial, sans-serif">11h</text>
   <rect x="247" y="218" width="284" height="40" fill="#F2EDEB" rx="7" />
-  <text x="260" y="243" font-size="15" font-weight="600" fill="#161313" font-family="Inter">Horário livre</text>
-  <text x="175" y="323" font-size="18" font-weight="400" fill="#161313" font-family="IBM Plex Mono">INTERFACE ILUSTRATIVA</text>
+  <text x="260" y="243" font-size="15" font-weight="600" fill="#161313" font-family="Inter, Arial, sans-serif">Horário livre</text>
+  <text x="175" y="323" font-size="18" font-weight="400" fill="#161313" font-family="IBM Plex Mono, monospace">INTERFACE ILUSTRATIVA</text>
 </svg>

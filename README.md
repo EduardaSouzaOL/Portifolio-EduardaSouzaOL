@@ -12,16 +12,11 @@ Site estático de portfólio com design moderno e responsivo, contendo seções 
 
 ## ✨ Funcionalidades
 
-- **Identidade visual própria** (Figma): preto, branco quente, laranja, azul e vermelho, com a estampa tecnológica de fundo
-- **Abertura pensada para avaliadores**: frase de valor, provas (1º lugar no HACKA/TS 2026, tech lead, full stack no MedBooker) e botão de currículo
-- **Currículos em PDF**, em formato ATS: desenvolvimento (`curriculo-eduarda-souza.pdf`, de `cv/curriculo.html`) e gestão de projetos (`curriculo-eduarda-souza-projetos.pdf`, de `cv/curriculo-projetos.html`). Gere os dois com `node cv/gerar-pdf.js`
-- **Projetos em destaque** (BROTOLAB e MedBooker) com o meu papel, e carrossel com os outros projetos
-- **Pop-ups "Detalhes"** com o problema, a solução e a minha parte em cada projeto
-- **Navegação responsiva**
-- **Seção Experiência** com a trajetória do mais recente para o mais antigo
-- **Formulário de contato** integrado via [Formspree](https://formspree.io)
-- **Animações de reveal** ao rolar a página
-- **Links diretos** para GitHub, LinkedIn e e-mail
+- [Design V3 no Figma](https://www.figma.com/design/Vp7k5FCrtbRiObivl4304u/Identidade-Visual?node-id=127-6769) com marca Duda Souza e ilustrações próprias.
+- Menu responsivo, trajetória expansível e formulário de contato integrado ao Formspree.
+- PDFs de desenvolvimento e gestão de projetos. Gere os dois com `node cv/gerar-pdf.js`.
+- Estudos de caso com links diretos, por exemplo `index.html#projeto-medbooker`. Use Escape ou Voltar para fechar um projeto aberto pela página.
+- As interfaces do MedBooker e BROTOLAB são representações ilustrativas. O portal do Jornal do Commercio usa a imagem do projeto.
 
 ---
 
@@ -29,8 +24,8 @@ Site estático de portfólio com design moderno e responsivo, contendo seções 
 
 | # | Projeto | Tecnologias |
 |---|---------|-------------|
-| 001 | BROTOLAB — HACKA/TS 2026 (1º lugar, Desafio 1) | Kodiak (BBTS), Figma, front-end orientado a API |
-| 002 | MedBooker | Desenvolvimento full stack, saúde digital |
+| 001 | MedBooker | Desenvolvimento full stack, saúde digital |
+| 002 | BROTOLAB — HACKA/TS 2026 (1º lugar, Desafio 1) | Kodiak (BBTS), Figma, front-end orientado a API |
 | 003 | Portal de Notícias — Jornal do Commercio | Django, Python, HTML, CSS, Git |
 | 004 | MesoShell | C, Linux, Gestão de Processos, Git |
 | 005 | Produto Tensorial | C, OpenMP, Estruturas de Dados, Valgrind |
@@ -42,26 +37,21 @@ Site estático de portfólio com design moderno e responsivo, contendo seções 
 
 - **HTML5** — estrutura semântica
 - **CSS3** — estilização, animações e responsividade
-- **JavaScript** — interatividade e animações de scroll
-- **Google Fonts** — Inter, IBM Plex Mono e Boldonse
-- **Formspree** — envio do formulário de contato
+- **JavaScript** — navegação, diálogos e envio do formulário
+- **Inter e IBM Plex Mono** — arquivos WOFF2 locais e licenças em `fonts/`
 
----
+## 📁 Estrutura de arquivos
 
-## 📁 Estrutura de Arquivos
-
+```text
+index.html      Conteúdo, âncoras e diálogos
+css/            Tokens, base, componentes e seções
+js/             Navegação, projetos e contato
+assets/         Marca, adesivos e interfaces ilustrativas
+img/            Fotos e grafismos
+fonts/          Fontes locais
+cv/             Fontes dos currículos
+docs/           Auditoria, plano e pranchas SVG
 ```
-portfolio/
-├── index.html          # Estrutura principal da página
-├── style.css           # Estilos e layout
-├── script.js           # Interatividade e animações
-├── img/                 # Fotos pessoais (em pé, sentada) e do BROTOLAB (HACKA/TS 2026)
-│   └── identidade/      # Grafismos da identidade visual (SVG)
-├── jornal-commercio.jpg  # Imagem do projeto Jornal do Commercio
-└── foto-Recnplay.jpeg  # Foto pessoal
-```
-
----
 
 ## 🚀 Como Executar Localmente
 
