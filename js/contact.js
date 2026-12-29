@@ -15,7 +15,7 @@ if (form) {
     fields.forEach(f => { f.removeAttribute('aria-invalid'); f.removeAttribute('aria-describedby'); });
     const markInvalid = f => { f.setAttribute('aria-invalid', 'true'); f.setAttribute('aria-describedby', 'formFeedback'); f.focus(); };
 
-    const empty = fields.find(f => !f.value.trim());
+    const empty = fields.find(f => f.required && !f.value.trim());
     if (empty) {
       markInvalid(empty);
       showFeedback('Preencha o campo "' + form.querySelector('label[for="' + empty.id + '"]').textContent + '".', 'error');
@@ -34,6 +34,8 @@ if (form) {
       const res = await fetch(form.action, {
         method: 'POST',
         headers: { 'Accept': 'application/json' },
+        credentials: 'omit',
+        referrerPolicy: 'no-referrer',
         body: new FormData(form)
       });
       if (!res.ok) throw new Error('Resposta inesperada do servidor.');

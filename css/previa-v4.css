@@ -1,0 +1,96 @@
+.hero{grid-template-columns:1.25fr 1fr;padding-block:clamp(32px,4vw,60px);gap:6%}
+.hero h1{font-size:clamp(3.4rem,6.5vw,6rem);letter-spacing:-.065em;line-height:1;margin:18px 0}
+.hero h1 span{color:var(--orange)}
+.hero .goal{font-size:clamp(1.3rem,2.1vw,2rem);line-height:1.23;margin-bottom:18px}
+.hero .bio{max-width:48ch;color:#dedadb;line-height:1.55}
+.hero .actions{margin:22px 0 8px}
+.portrait{background:none;position:relative}
+.portrait picture img{width:100%;aspect-ratio:1.04;object-fit:cover;object-position:center 32%;border-radius:48% 48% 16px 16px}
+.portrait .frevo{right:-6%;bottom:-1%;width:30%}
+.portrait .code{left:-4%;top:8%;width:22%}
+.proof{border-top:1px solid #48423e;display:grid;grid-template-columns:repeat(3,1fr);gap:4%;padding:28px 0 36px}
+.proof a{text-decoration:none;display:grid;gap:6px;align-content:start}
+.proof b{font-size:clamp(18px,1.55vw,24px);line-height:1.2}
+.proof a:hover b{text-decoration:underline}
+.proof small{color:#dbd6d4;font-size:15px}
+.proof .label{font-size:13px}
+#experiencia h2{margin-bottom:22px}
+#experiencia h3{font-size:clamp(26px,3vw,48px)}
+:is(#experiencia,#ensino) dl{gap:0;align-items:start}
+:is(#experiencia,#ensino) dt,:is(#experiencia,#ensino) dd{border-top:1px solid #363333;padding:22px 0;height:100%}
+:is(#experiencia,#ensino) dd{font-size:clamp(19px,1.7vw,27px)}
+:is(#experiencia,#ensino) dd p{margin-top:8px;font:400 1rem/1.5 Inter,sans-serif;color:#d9d9d9;max-width:64ch}
+:is(#experiencia,#ensino) dt{color:var(--orange)}
+:is(#experiencia,#ensino) .award{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;margin-top:36px}
+.award img{border-radius:18px}
+.award h3{margin:14px 0}
+.award a{display:inline-block;margin-top:20px;color:var(--orange)}
+@media(max-width:760px){
+.hero,.proof,:is(#experiencia,#ensino) .award{grid-template-columns:1fr;gap:18px}
+.hero .portrait{order:0;display:none}
+.hero h1{font-size:clamp(2.6rem,11vw,5rem)}
+.proof a{gap:4px}.proof small{font-size:14px}
+:is(#experiencia,#ensino) dd{border:0;padding:0 0 22px}
+:is(#experiencia,#ensino) dt{padding:14px 0 6px;margin:0}
+}
+nav #links{gap:clamp(14px,2vw,34px);font-size:.925rem}
+.hero h1{font-size:clamp(3rem,5.8vw,6rem)}
+.proof{border-bottom:1px solid #433d3b}
+#experiencia,#ensino,#pesquisa,#competencias{padding-block:clamp(38px,5vw,70px)}
+#experiencia h2,#ensino h2,#pesquisa h2,#competencias h2,#sobre h2{font-size:clamp(2rem,4vw,3.5rem);margin:14px 0 26px}
+:is(#experiencia,#ensino) dd a,.award a{display:inline-block;font-size:1rem;padding-block:12px;color:var(--orange)}
+:is(#experiencia,#ensino) dl{margin-bottom:0}
+#pesquisa,#competencias{background:var(--paper);color:var(--ink)}
+#pesquisa{border-top:1px solid #c9beba}
+#pesquisa .label,#competencias .label{color:var(--ink)}
+.intro{max-width:62ch;font-size:1.16rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:26px}
+.skills div{border-top:1px solid #baa9a0;padding-top:18px}
+.skills h3{font-size:1.25rem;letter-spacing:-.02em;margin-bottom:10px}
+#sobre p:not(.label){font-size:1.15rem;line-height:1.6;font-weight:400}
+#sobre p.label{font:400 .9rem var(--mono)}
+.award{background:#191617;border-radius:20px;padding:clamp(18px,3vw,36px)}
+@media(min-width:761px) and (max-width:1060px){
+ nav img{width:122px}nav #links{gap:12px;font-size:.8rem}
+ nav.wrap{width:95%}
+}
+@media(max-width:760px){
+ .hero{position:relative}
+ .hero h1{font-size:clamp(2.2rem,9.4vw,4.2rem);max-width:72%;min-height:clamp(76px,16vw,120px)}
+ .hero .portrait{display:block;position:absolute;top:58px;right:0;width:24%;max-width:110px}
+ .portrait picture img{width:100%;height:auto;aspect-ratio:1;object-position:center 26%;border-radius:50%}
+ .portrait .frevo{width:45%}
+ .hero .goal{margin-top:26px}
+ nav #links{gap:0;max-height:70dvh}
+ #sobre img{display:block;width:130px;justify-self:start}
+ .proof a{border-left:2px solid var(--orange);padding-left:16px}
+}
+@media print{
+ @page{margin:11mm}
+ body,body *{color:black!important;background:white!important;font-size:10pt!important;line-height:1.35!important}
+ header,.portrait,.actions,.proof,.secondary,.preview,dialog,footer,details,.skip-link,img,.technical code,main a:not(.email),#sobre{display:none!important}
+ .wrap{width:100%}
+ main section,.hero,#experiencia,#projetos,#ensino,#pesquisa,#competencias{padding:6px 0!important;display:block}
+ h1,h2,h3,p,dl,.technical-title{margin:4px 0!important}
+ h1{font-size:22pt!important}h2{font-size:15pt!important}
+ dl{grid-template-columns:24% 1fr!important}
+ dt,dd,.feature,.award,.technical article,.skills div{padding:5px 0!important;break-inside:avoid}
+ .skills,.technical{grid-template-columns:1fr 1fr;gap:8px}
+ .feature,.award{display:block!important}
+ .hero:after{content:"cc.mariaeduardasouza@gmail.com  ·  linkedin.com/in/eduardasouzaol"}
+}
+@media print {
+ body main *:not(h1,h2){line-height:1.25!important} body main :is(p,h2,h3,dl,.technical-title,.label,.modal-sub){margin:2px 0!important} body main .wrap{padding-block:3px!important} body main :is(.technical article,.award,.feature,.skills div){padding:3px 0!important} #pesquisa{break-before:page}
+ .wrap,nav.wrap{width:100%}
+ .hero h1{min-height:0;max-width:none}
+ .hero .portrait,#sobre,#sobre img,.award img,.preview,nav,header,footer,.feature .actions,.hero .actions,.technical a,#contato,main a{display:none!important}
+ #ensino dt,#ensino dd,#experiencia dt,#experiencia dd{height:auto;padding:5px 0!important}
+ #ensino dl,#experiencia dl{margin:0!important;gap:0}
+ .technical,.skills{display:block}
+ #pesquisa h2,#ensino h2,#competencias h2,#experiencia h2{margin:5px 0}
+ .hero:after{content:"cc.mariaeduardasouza@gmail.com  ·  linkedin.com/in/eduardasouzaol  ·  github.com/EduardaSouzaOL"}
+}
+.privacy { max-width: 68ch; margin-block: 12px; }
+.privacy p + p { margin-top: 12px; }
+#pesquisa .training { display:inline-block; padding:12px 0; font-weight:700; }
+@media print { #pesquisa .training {display:none!important} }

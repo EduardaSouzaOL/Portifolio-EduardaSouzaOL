@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://formspree.io/f/maqpzqpk; form-action https://formspree.io/f/maqpzqpk; object-src 'none'">
+    <meta name="referrer" content="no-referrer">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eduarda Souza · Desenvolvimento de software</title>
+    <meta name="author" content="Maria Eduarda Souza de Oliveira" />
+    <meta name="description" content="Eduarda Souza: desenvolvedora full stack em formação e pesquisadora em HPC no CESAR. 1º lugar no Desafio 1 do HACKA/TS e 2º no Hackathon Aries 2026. Procuro estágio em desenvolvimento." />
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+    <link rel="preload" as="font" href="fonts/inter.woff2" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <script defer src="js/navigation.js"></script>
+    <script defer src="js/projects.js"></script>
+    <script defer src="js/contact.js"></script>
+<link rel="stylesheet" href="css/previa-v4.css">
+</head>
+<body>
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+    <header>
+        <nav class="wrap" aria-label="Principal">
+            <a href="#inicio"><img src="assets/logos/logo-fundo-escuro.svg" width="198" height="39" alt="Duda Souza · Início"></a>
+            <button hidden id="menu" aria-expanded="false" aria-controls="links">Menu +</button>
+            <div id="links">
+                <a href="#experiencia">Experiência</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#pesquisa">Pesquisa</a>
+                <a href="#ensino">Ensino</a>
+                <a href="#competencias">Competências</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </div>
+        </nav>
+    </header>
+    <main id="conteudo">
+        <section class="wrap hero" id="inicio" aria-labelledby="nome">
+            <div>
+                <p class="label">Recife, PE / Busco estágio em desenvolvimento</p>
+                <h1 id="nome">Eduarda Souza<span>.</span></h1>
+                <p class="goal">Desenvolvedora full stack e pesquisadora no CESAR.</p>
+                <p class="bio">Trabalho com software para a área da saúde e pesquiso computação de alto desempenho. Desde 2025, ajudo estudantes da CESAR School a ir da lógica de programação ao paralelismo.</p>
+                <div class="actions">
+                    <a class="btn primary" href="#experiencia">Minha trajetória ↓</a>
+                    <a class="btn light" href="curriculo-v4.pdf" download>Currículo (PDF) ↓</a>
+                </div>
+
+            </div>
+            <div class="portrait">
+                <picture>
+
+                    <img src="img/foto-em-pe-600.jpg" fetchpriority="high" width="600" height="800" alt="Eduarda Souza">
+                </picture>
+                <img class="code" src="assets/adesivos/balao-de-codigo.svg" alt="">
+                <img class="frevo" src="assets/adesivos/sombrinha-de-frevo.svg" alt="">
+            </div>
+        </section>
+
+
+        <div class="proof wrap">
+            <a href="#experiencia"><span class="label">Produto em produção</span><b>Saúde digital ↓</b><small>Desenvolvimento full stack</small></a>
+            <a href="#projeto-hackats" data-case aria-haspopup="dialog"><span class="label">Liderança técnica</span><b>1º lugar no Desafio 1 →</b><small>HACKA/TS 2026</small></a>
+            <a href="#ensino"><span class="label">Ensino desde 2025</span><b>CESAR School ↓</b><small>Duas monitorias e ensino de robótica</small></a>
+        </div>
+        <section id="experiencia" class="wrap">
+            <p class="label">01 / Trajetória</p>
+            <h2>Experiência profissional</h2>
+            <dl>
+                <dt>Nov 2026 – atual</dt><dd>Desenvolvedora full stack · Saúde digital<p>Atuo no front-end e no back-end de um produto em produção para o setor de saúde.</p></dd>
+                <dt>Nov 2026 – atual</dt><dd>Assistente comercial · Líder Biz<p>Trabalho como freelancer com prospecção comercial e produtos digitais.</p></dd>
+                <dt>Out 2026 – atual</dt><dd>Pesquisadora · CESAR<p>Pesquiso computação de alto desempenho em regime de meio período.</p><a href="#pesquisa">Pesquisa e projetos em C ↓</a></dd>
+            </dl>
+        </section>
+        <section id="projetos" tabindex="-1" aria-labelledby="foco">
+          <div class="wrap">
+            <p class="label">02 / Portfólio</p>
+            <h2 id="foco">Projetos em foco</h2>
+            <div id="todos-projetos">
+              <article class="feature">
+                <div>
+                    <p class="label">01 / Conecta Recife · 1º lugar no Desafio 1</p>
+                    <h3>HACKA/TS 2026</h3>
+                    <p class="role">Tech lead · Front-end, back-end e análise de dados</p>
+                    <p>Como marcar uma consulta sem saber o nome do serviço? Em 24 horas, criamos um protótipo que sugere por onde começar, explica o motivo e acompanha o pedido até a conclusão.</p>
+                    <div class="actions">
+                        <a class="btn" href="#projeto-hackats" data-case aria-haspopup="dialog">Estudo de caso<span class="sr-only"> do HACKA/TS 2026</span> →</a>
+                    </div>
+                </div>
+                <div class="preview"><img src="assets/projetos/brotolab.svg" loading="lazy" width="600" height="336" alt="Ilustração da seleção de serviços e acompanhamento de uma consulta no Conecta Recife"></div>
+              </article>
+              <article class="feature">
+                <div>
+                    <p class="label">02 / Web · Cliente real</p>
+                    <h3>Jornal do Commercio</h3>
+                    <p class="role">Tech lead / Django + Python</p>
+                    <p>Desenvolvi o front-end do portal. Usamos tags e perfis para encurtar o caminho do leitor até as notícias.</p>
+                    <div class="actions">
+                        <a class="btn" href="#projeto-jc" data-case aria-haspopup="dialog">Estudo de caso<span class="sr-only"> de Jornal do Commercio</span> →</a>
+                    </div>
+                </div>
+                <div class="preview"><img src="jornal-commercio.jpg" loading="lazy" width="600" height="336" alt="Painel do leitor do Jornal do Commercio"></div>
+              </article>
+            </div>
+          </div>
+        </section>
+        <section id="pesquisa">
+          <div class="wrap">
+            <p class="label">03 / Pesquisa e sistemas</p>
+            <h2>Computação de alto desempenho</h2>
+            <p class="intro">No CESAR, sou pesquisadora em HPC em meio período. Na CESAR School, ensino como processos e threads dividem o trabalho de um programa.</p>
+            <a class="training" href="https://github.com/EduardaSouzaOL/programa-formacao-HPC">Ver exercícios de formação em HPC com MPI no GitHub ↗</a>
+            <h3 class="technical-title">Projetos individuais em C</h3>
+            <div class="technical">
+                <article>
+                    <code aria-hidden="true">$ cat notas.txt | sort</code>
+                    <h3>MesoShell</h3>
+                    <p>Implementei um shell que executa comandos, redireciona entradas e saídas e conecta processos no Linux.</p>
+                    <a href="#projeto-mesoshell" data-case aria-haspopup="dialog">Linux · C　 Ver projeto<span class="sr-only"> MesoShell</span> →</a>
+                </article>
+                <article>
+                    <code aria-hidden="true">[ A ] ⊗ [ B ]</code>
+                    <h3>Produto Tensorial</h3>
+                    <p>Paralelizei o cálculo com OpenMP e verifiquei a alocação dinâmica com Valgrind. O teste não apontou vazamentos.</p>
+                    <a href="#projeto-tensorial" data-case aria-haspopup="dialog">OpenMP · C　 Ver projeto<span class="sr-only"> Produto Tensorial</span> →</a>
+                </article>
+            </div>
+          </div>
+        </section>
+        <section id="ensino" class="wrap">
+            <p class="label">04 / Ensino e liderança</p>
+            <h2>Da monitoria à liderança técnica</h2>
+            <dl>
+                <dt>Ago 2026 – atual</dt><dd>Monitora de Infraestrutura de Software · CESAR School<p>Ajudo a turma a entender processos, threads e programação paralela com OpenMP e MPI.</p></dd>
+                <dt>2025</dt><dd>Palestrante e instrutora · REC’n’Play<p>Apresentei uma palestra e conduzi uma oficina prática de desenvolvimento de jogos.</p></dd>
+                <dt>Set – out 2025</dt><dd>Instrutora de Robótica Educacional · CESAR School<p>Ensinei tecnologia para crianças por meio de atividades práticas de robótica.</p></dd>
+                <dt>Ago 2025 – ago 2026</dt><dd>Monitora de Introdução à Computação · CESAR School<p>Conduzi sessões de estudo, orientei alunos individualmente em lógica e algoritmos e colaborei com docentes na revisão dos materiais de aula.</p></dd>
+            </dl>
+            <div class="award">
+                <img src="assets/adesivos/sombrinha-de-frevo.svg" width="200" height="202" alt="" loading="lazy">
+                <div><p class="label">Hackathons / 2026</p><h3>Dois pódios em 2026</h3>
+                <p>Em julho, minha equipe conquistou o 2º lugar no Hackathon Aries. Em novembro, liderei a equipe no HACKA/TS. Vencemos o Desafio 1 e recebemos a maior nota geral do evento.</p>
+                <a href="#projeto-hackats" data-case>Ver meu papel no HACKA/TS 2026 →</a></div>
+            </div>
+        </section>
+        <section id="competencias">
+          <div class="wrap">
+            <p class="label">05 / Competências</p>
+            <h2>Ferramentas e prática</h2>
+            <div class="skills">
+                <div><h3>Desenvolvimento web</h3><p>PHP, MySQL, Python, Django, JavaScript, HTML e CSS</p></div>
+                <div><h3>Sistemas e paralelismo</h3><p>C, Linux, OpenMP, MPI e Valgrind</p></div>
+                <div><h3>Design e colaboração</h3><p>Figma, Git, GitHub, liderança técnica e mentoria</p></div>
+                <div><h3>Outras linguagens</h3><p>Java, C++ e C#</p></div>
+                <div><h3>Em estudo</h3><p>React</p></div>
+            </div>
+          </div>
+        </section>
+        <section id="sobre" class="wrap">
+            <div>
+                <p class="label">06 / Sobre mim</p>
+                <h2>Oi, sou a Duda!</h2>
+                <p>Estudo Ciência da Computação na CESAR School, em Recife. Já ensinei robótica para crianças e hoje ajudo colegas a entender como um programa executa várias tarefas ao mesmo tempo.</p>
+                <p>Ensinar me fez prestar atenção em como cada pessoa pensa. Quando desenvolvo uma interface, gosto de começar pela pergunta que alguém faria ao abrir o aplicativo.</p>
+                <p>No HACKA/TS, vi como mudar a ordem das informações podia tornar o agendamento de uma consulta mais claro. É essa parte do desenvolvimento que mais me interessa: entender o que a pessoa quer fazer e transformar isso em código.</p>
+            </div>
+            <img src="assets/adesivos/duda.svg" width="200" height="202" loading="lazy" alt="">
+        </section>
+        <section id="contato" aria-labelledby="conversa">
+          <div class="wrap">
+            <h2 id="conversa">Vamos conversar?</h2>
+            <a class="email" href="mailto:cc.mariaeduardasouza@gmail.com">cc.mariaeduardasouza@gmail.com</a>
+            <div class="actions">
+                <a href="https://www.linkedin.com/in/eduardasouzaol">LinkedIn ↗</a>
+                <a href="https://github.com/EduardaSouzaOL">GitHub ↗</a>
+                <a href="https://www.instagram.com/maduoncode/">Instagram ↗</a>
+            </div>
+            <details>
+                <summary>Enviar uma mensagem</summary>
+                <p id="notice" class="privacy">Ao enviar, seu e-mail, mensagem e nome (se informado) passam pelo Formspree para que eu possa responder. Não inclua dados de saúde, documentos ou informações confidenciais. Você também pode usar o e-mail acima.</p>
+                <a href="#privacy-text">Como seus dados são tratados ↓</a>
+                <form aria-describedby="notice" class="contact-form" id="contactForm" action="https://formspree.io/f/maqpzqpk" method="POST" novalidate>
+                    <div class="field">
+                        <label for="name">Nome (opcional)</label>
+                        <input type="text" id="name" name="name" autocomplete="name" maxlength="100" />
+                    </div>
+                    <div class="field">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" autocomplete="email" inputmode="email" maxlength="254" required />
+                    </div>
+                    <div class="field">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" rows="4" maxlength="2000" required></textarea>
+                    </div>
+                    <button type="submit" class="btn" id="submitBtn">Enviar mensagem</button>
+                    <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+                </form>
+            </details>
+            <details id="privacidade" class="privacy">
+                <summary>Privacidade e contato</summary>
+                <p id="privacy-text">Eu, Eduarda Souza, uso os dados da mensagem para responder ao seu contato profissional. Para pedir acesso, correção ou exclusão dos seus dados, escreva para <a href="mailto:cc.mariaeduardasouza@gmail.com">cc.mariaeduardasouza@gmail.com</a>.</p>
+                <p>O formulário usa o <a href="https://formspree.io/legal/privacy-policy/">Formspree</a>, que pode tratar dados técnicos e processar informações nos Estados Unidos. A mensagem pode ficar armazenada no serviço e na minha caixa de e-mail. O envio direto por e-mail dispensa o Formspree.</p>
+                <p>Esta página não usa cookies de análise ou publicidade. Na versão hospedada no <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a>, o GitHub registra o IP de visitantes para segurança. Sites externos têm suas próprias políticas.</p>
+            </details>
+            <footer><a href="#inicio">Voltar ao início ↑</a></footer>
+          </div>
+        </section>
+    </main>
+
+    <dialog class="modal" id="modal-hackats" aria-labelledby="modal-hackats-titulo">
+        <div class="modal-head">
+            <p class="modal-kicker">01 / HACKATHON</p>
+            <button type="button" class="btn btn--close" data-close>Fechar <span aria-hidden="true">×</span></button>
+        </div>
+        <h2 class="modal-title" id="modal-hackats-titulo">HACKA/TS 2026</h2>
+        <p class="modal-sub">Conecta Recife · Protótipo desenvolvido em 24 horas no Porto Digital, durante o REC’n’Play.</p>
+        <img class="case-cover" src="assets/projetos/brotolab.svg" loading="lazy" alt="Ilustração conceitual da escolha de um serviço e do acompanhamento do pedido">
+        <div class="modal-info">
+            <div>
+                <h3>O desafio</h3>
+                <p>O Conecta Recife reunia mais de 800 serviços. Como ajudar alguém que precisava de atendimento, mas não sabia o que digitar na busca? Os dados do desafio apontavam a saúde como principal motivo de acesso. Escolhemos o agendamento de consultas para testar a ideia.</p>
+            </div>
+            <div>
+                <h3>Dois caminhos para a mesma consulta</h3>
+                <p>Usamos dois perfis fictícios. Mariana, uma mãe com pouco tempo, precisava chegar logo ao agendamento. Seu Antônio, que fazia acompanhamento contínuo, precisava entender qual era a próxima etapa.</p>
+                <p>Em vez de repetir as últimas buscas, a tela inicial sugeria o serviço conforme o momento de cada pessoa. Ela podia consultar o motivo da sugestão, ajustar a personalização e acompanhar o pedido até a conclusão.</p>
+            </div>
+            <div>
+                <h3>Minha contribuição</h3>
+                <p>Liderei a equipe técnica, analisei os dados do desafio e implementei o back-end e o front-end do protótipo no Kodiak, da BBTS. Trabalhei com a equipe de design para transformar as telas do Figma em um fluxo navegável.</p>
+                <p>As regras de recomendação ficaram no servidor. A interface exibia o que a API retornava, permitindo incluir outros serviços por configuração. Nos testes em equipe, ajustamos a ordem das informações para deixar o próximo passo mais claro.</p>
+            </div>
+            <div>
+                <h3>Privacidade desde o desenho da solução</h3>
+                <p>A proposta previa pedir autorização específica para usar dados de saúde e evitar deduzir condições médicas a partir da navegação. Quem chegasse sem histórico também teria um caminho para encontrar o serviço.</p>
+            </div>
+            <div>
+                <h3>Do hackathon à Emprel</h3>
+                <p>Conquistamos o primeiro lugar no Desafio 1 e a maior nota geral do HACKA/TS 2026. Depois, visitei a Emprel com a equipe para discutir a proposta com quem desenvolve o Conecta Recife.</p>
+            </div>
+            <ul class="tags" role="list"><li>Kodiak</li><li>Figma</li><li>API</li><li>Análise de dados</li><li>GovTech</li></ul>
+        </div>
+    </dialog>
+
+
+    <dialog class="modal" id="modal-jc" aria-labelledby="modal-jc-titulo">
+        <div class="modal-head">
+            <p class="modal-kicker">02 / WEB · DJANGO</p>
+            <button type="button" class="btn btn--close" data-close>Fechar <span aria-hidden="true">×</span></button>
+        </div>
+        <h2 class="modal-title" id="modal-jc-titulo">Portal Jornal do Commercio</h2>
+        <p class="modal-sub">Projeto acadêmico com cliente real · tech lead e front-end</p>
+        <div class="modal-visual modal-visual--photo">
+            <img src="jornal-commercio.jpg" width="800" height="525" loading="lazy" alt="Mockup da home logada do portal do Jornal do Commercio" />
+        </div>
+        <div class="modal-info">
+            <div>
+                <h3>Minha parte</h3>
+                <p>Fui a <strong>tech lead</strong> do time e desenvolvi o <strong>front-end</strong>.</p>
+            </div>
+            <div>
+                <h3>O problema</h3>
+                <p>O portal enfrentava uma queda no engajamento: os leitores passavam menos tempo consumindo notícias e
+                    voltavam com menos frequência. O diagnóstico apontou jornadas longas demais e uma interface pouco
+                    atrativa como as principais barreiras entre o leitor e o conteúdo.</p>
+            </div>
+            <div>
+                <h3>A solução</h3>
+                <ul>
+                    <li>Recomendações por tags e perfil do leitor.</li>
+                    <li>Comunidades de discussão e o JC Quest, um quiz com moedas.</li>
+                    <li>Login e painel administrativo com métricas de engajamento.</li>
+                </ul>
+            </div>
+            <ul class="tags" role="list"><li>Django</li><li>Python</li><li>HTML</li><li>CSS</li><li>Git</li></ul>
+            <div class="modal-links">
+                <a href="https://github.com/EduardaSouzaOL/Projetos2_JC_REC.O" target="_blank" rel="noopener noreferrer" class="btn">GitHub <span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="modal" id="modal-mesoshell" aria-labelledby="modal-mesoshell-titulo">
+        <div class="modal-head">
+            <p class="modal-kicker">03 / SISTEMAS · C</p>
+            <button type="button" class="btn btn--close" data-close>Fechar <span aria-hidden="true">×</span></button>
+        </div>
+        <h2 class="modal-title" id="modal-mesoshell-titulo">MesoShell</h2>
+        <p class="modal-sub">Shell em C</p>
+        <div class="modal-visual">
+            <img src="img/identidade/sinal-digital.svg" width="428" height="214" alt="" />
+        </div>
+        <div class="modal-info">
+            <div>
+                <h3>O projeto</h3>
+                <p>Shell em C feito do zero: executa comandos, redireciona entrada e saída e faz comunicação entre processos no Linux.</p>
+            </div>
+            <div>
+                <h3>O que envolve</h3>
+                <p>Gestão de processos, manipulação de entrada e saída e comunicação entre processos no Linux.</p>
+            </div>
+            <ul class="tags" role="list"><li>C</li><li>Gestão de processos</li><li>Manipulação de I/O</li><li>Comunicação</li><li>Linux</li><li>Git</li></ul>
+            <div class="modal-links">
+                <a href="https://github.com/EduardaSouzaOL/mini-shell" target="_blank" rel="noopener noreferrer" class="btn">GitHub <span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="modal" id="modal-tensorial" aria-labelledby="modal-tensorial-titulo">
+        <div class="modal-head">
+            <p class="modal-kicker">04 / ESTRUTURAS DE DADOS · C</p>
+            <button type="button" class="btn btn--close" data-close>Fechar <span aria-hidden="true">×</span></button>
+        </div>
+        <h2 class="modal-title" id="modal-tensorial-titulo">Produto Tensorial</h2>
+        <p class="modal-sub">Implementação em C</p>
+        <div class="modal-visual">
+            <img src="img/identidade/rede-de-nos.svg" width="550" height="275" alt="" />
+        </div>
+        <div class="modal-info">
+            <div>
+                <h3>O projeto</h3>
+                <p>Programa em C capaz de processar e calcular o produto tensorial de múltiplas matrizes passadas por
+                    arquivos de texto.</p>
+            </div>
+            <div>
+                <h3>O desafio</h3>
+                <p>Os dados crescem de forma exponencial a cada matriz. O projeto destaca a manipulação de ponteiros e o
+                    gerenciamento eficiente de memória dinâmica, com zero vazamentos atestado pelo Valgrind.</p>
+            </div>
+            <ul class="tags" role="list"><li>C</li><li>Estruturas de dados</li><li>Gerenciamento de memória</li><li>OpenMP</li><li>Serial</li><li>Threads</li></ul>
+            <div class="modal-links">
+                <a href="https://github.com/EduardaSouzaOL/Produto-Tensorialv2" target="_blank" rel="noopener noreferrer" class="btn">GitHub <span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>
+
