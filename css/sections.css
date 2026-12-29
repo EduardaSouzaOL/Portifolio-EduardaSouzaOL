@@ -1,0 +1,77 @@
+.hero, .feature, #sobre, .technical {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap);
+  align-items: center;
+}
+.hero { padding-block: clamp(40px, 5vw, 76px); grid-template-columns: 1.12fr 1fr; font-size: clamp(1rem, 1.4vw, 1.25rem); }
+h1 { font-size: clamp(4rem, 7.6vw, 7rem); line-height: .94; margin: 20px 0 24px; }
+.goal { font-size: clamp(1.17rem, 1.9vw, 1.75rem); font-weight: 700; margin-bottom: 8px; }
+.hero .actions { margin: 26px 0 4px; }
+.secondary { color: var(--muted); font-size: .88rem; }
+.portrait { position: relative; background: var(--orange); border-radius: 26px; }
+.portrait picture img { width: 70%; margin: auto; }
+.code, .frevo { position: absolute; }
+.code { top: 3%; width: 24%; left: -8%; transform: rotate(-9deg); }
+.frevo { bottom: 1%; right: -5%; width: 36%; transform: rotate(10deg); }
+
+#projetos { background: var(--paper); color: var(--ink); padding-block: var(--gap); }
+#projetos .label { color: var(--ink); }
+#foco { margin: 14px 0 36px; }
+.feature { padding-block: 38px; border-top: 1px solid #cfc4bb; }
+.feature:nth-child(odd) .preview { order: 1; }
+.feature:nth-child(even) .preview { order: -1; }
+.feature h3 { margin-block: 14px; }
+.role { font-weight: 700; margin-bottom: 12px; }
+.feature p:not(.label) { max-width: 42ch; font-size: clamp(1rem, 1.35vw, 1.19rem); }
+.feature .actions { margin-top: 24px; gap: 24px; }
+.preview img { width: 100%; aspect-ratio: 600/336; object-fit: contain; background: black; border-radius: var(--radius); }
+.technical-title { font-size: clamp(1.9rem, 3vw, 2.8rem); margin: 36px 0 24px; }
+.technical { gap: 24px; align-items: stretch; }
+.technical article { background: var(--ink); color: var(--white); padding: clamp(20px, 2.5vw, 36px); border-radius: var(--radius); position: relative; }
+.technical h3 { margin: 28px 0 12px; font-size: clamp(1.55rem, 2.3vw, 2rem); }
+.technical code { font-size: 1.2rem; }
+.technical a { margin-top: 20px; }
+.technical a::after { content: ""; position: absolute; inset: 0; }
+#experiencia, #sobre { padding-block: max(48px, var(--gap)); }
+dl { display: grid; grid-template-columns: 24% 1fr; gap: 18px; align-items: center; margin-block: 28px; }
+dt { color: var(--muted); }
+dd { margin: 0; font-size: clamp(1.2rem, 2.3vw, 2rem); font-weight: 700; line-height: 1.25; }
+details dd { font-size: 1.1rem; }
+#sobre { border-top: 1px solid #383838; grid-template-columns: 2fr 1fr; }
+#sobre p { font-weight: 600; font-size: clamp(1.25rem, 2.1vw, 2rem); margin-top: 24px; line-height: 1.35; }
+#sobre img { justify-self: center; }
+#contato { background: var(--orange); color: black; padding-top: max(42px, var(--gap)); }
+.email { display: inline-block; margin-top: 18px; font-size: clamp(1rem, 2vw, 1.6rem); font-weight: 600; overflow-wrap: anywhere; max-width: 100%; }
+#contato .actions { margin: 14px 0; gap: 20px; }
+form { max-width: 620px; display: grid; gap: 14px; padding: 18px 0; }
+.field { display: grid; gap: 4px; font-weight: 600; }
+input,textarea { width: 100%; padding: 10px; background: var(--white); border: 1px solid black; border-radius: 8px; font-weight: 400; }
+textarea { resize: vertical; }
+footer { margin-top: 36px; border-top: 1px solid #714512; padding-block: 18px; font-size: .9rem; }
+@media (max-width: 960px) {
+  .hero .actions { gap: 8px; }
+  .hero .btn { padding-inline: 14px; font-size: .875rem; }
+}
+@media (max-width: 760px) {
+  .hero, .feature, .technical, #sobre { grid-template-columns: minmax(0,1fr); }
+  .hero { padding: 22px 0 38px; gap: 22px; }
+  .portrait { order: -1; border-radius: 16px; }
+  .portrait picture img { height: clamp(148px, 50vw, 226px); width: auto; }
+  .frevo { width: 26%; right: 3%; }
+  .code, #sobre img { display: none; }
+  h1 { font-size: clamp(3.25rem, 14.8vw, 4.5rem); margin: 12px 0 18px; }
+  .hero .actions { margin-top: 18px; }
+  .hero .btn { flex: 1 0 auto; }
+  .label { font-size: .8rem; }
+  #projetos { padding-block: 42px; }
+  #foco { margin-bottom: 24px; }
+  .feature { padding-block: 28px; }
+  .feature:nth-child(odd) .preview { order: -1; }
+  dl { grid-template-columns: 1fr; gap: 4px; }
+  dd + dt { margin-top: 18px; }
+}
+@media (max-width: 360px) {
+  .hero .btn { padding-inline: 8px; font-size: .81rem; }
+  .feature .actions, #contato .actions { gap: 12px; }
+}
