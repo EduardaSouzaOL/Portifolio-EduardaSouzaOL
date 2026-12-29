@@ -1,5 +1,15 @@
 # Portfólio de desenvolvimento · Plano de melhorias
 
+## Revisão da seção de projetos · V3
+
+[Versão atual no Figma](https://www.figma.com/design/Vp7k5FCrtbRiObivl4304u/Identidade-Visual?node-id=127-6769) · [SVG da V3](Portfolio-V3.svg)
+
+A V3 prioriza a experiência profissional no MedBooker, seguida pela liderança no BROTOLAB e pelo trabalho com o Jornal do Commercio. MesoShell e Produto Tensorial têm cartões próprios. A página inicial e os dois estudos de caso foram desenhados para desktop e celular.
+
+As interfaces do MedBooker e do BROTOLAB são ilustrações conceituais. Validar os fluxos e substituir por capturas autorizadas antes da publicação. A imagem do Jornal do Commercio vem de `jornal-commercio.jpg`. Os botões representam ações previstas para a implementação. O site permanece inalterado.
+
+## Proposta inicial · V2
+
 [Prancha no Figma](https://www.figma.com/design/Vp7k5FCrtbRiObivl4304u/Identidade-Visual?node-id=126-6426) · [Arquivo SVG](Portfolio-V2.svg) · [Diagnóstico inicial](relatorio-portfolio.md)
 
 **Objetivo** — quem recruta deve conseguir identificar a vaga buscada, consultar o currículo e explicar uma contribuição técnica de Eduarda. A proposta adota a identidade Duda Souza do ZIP e preserva o nome profissional Eduarda Souza.
